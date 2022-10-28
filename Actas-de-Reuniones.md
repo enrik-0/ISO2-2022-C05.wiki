@@ -122,3 +122,41 @@ El subgrupo de Javier y Enrique comenzará a trabajar en su tarea tras la reuni�
 
 **5. DUDAS Y PETICIONES.**
 Se ha expuesto al duda sobre el número de requisitos implementados mencionada en el primer punto (**1. Revisión de los requisitos identificados**), que será transmitida al profesor en una reunión extraordinara que tendrá lugar durante la clase del laboratorio de la asignatura.
+
+***
+
+# Reunión #3. 26/10/2022.
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 60 minutos.
+
+***
+
+Para esta reunión, se tratan los siguientes puntos:
+
+1. Consulta de dudas con el profesor.
+2. Revisión de lo propuesto hasta el momento.
+3. Dudas y peticiones.
+
+***
+
+**1. CONSULTA DE DUDAS CON EL PROFESOR.**
+
+Tras exponer nuestra duda sobre el número de funcionalidades a implementar de manera necesaria al profesor, nos ha dicho que la única condición es que implementemos como mínimo seis casos de uso (1 por integrante del equipo). También ha sugerido el uso de un supuesto en el que a cada caso de uso se le puedan mapear varios requisitos. Por tanto, hemos decidido tomar el enfoque respecto a los requisitos de los subgrupos de Ana y Ángel y de Javier y Enrique, siendo los requisitos propuestos por Aitor e Israel más cercanos a los casos de uso que a los requisitos. Por tanto, cada requisito se corresponderá con una única funcionalidad, y varios de ellos podrán estar mapeados al mismo requisito.
+
+**2. REVISIÓN DE LO PROPUESTO HASTA EL MOMENTO.**
+
+Tras consultar nuestra duda, hemos realizado los siguientes cambios en consecuencia a la respuesta del profesor:
+
+* Cambiamos el supuesto de "Un Requisito Funcional se mapeará en un solo Caso de Uso (1:1)" a "Un Caso de Uso será mapeado por uno o varios Requisitos Funcionales (1:N)".
+* Añadimos como supuesto el hecho de que se podrá trabajar los fines de semana, debido a que compaginamos estudios y trabajo en el proyecto y necesitamos horarios más flexibles que los de la jornada laboral típica.
+
+Debido a que no tenemos por qué implementar todas las funcionalidades, hemos descartado las funcionalidades de hacer un blog para los peregrinos y la de hacer ofertas a los peregrinos más activos para los dueños de los negocios, por ser estas menos fundamentales que las demás. De esta manera, prevemos que tendremos seis casos de uso en total. En nuestra lista de requisitos incluiremos todas las funcionalidades, pero dejaremos claro cuales son los que implementamos en la aplicación.
+
+Se ha debatido también sobre la forma en la que implementaremos la funcionalidad de "red social" de la aplicación, a lo que los seis integrantes han coincidido en el uso de comentarios y valoraciones por medio de 1 a 5 estrellas.
+
+Por último, se ha decidido que la planificación que realicen los subgrupos encargados de esta tarea sea con una fecha final del proyecto del 14/12, con el objetivo de tener un margen de una semana respecto a la entrega en el caso de que ocurran retrasos.
+
+**3. DUDAS Y PETICIONES.**
+
+En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
