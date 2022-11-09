@@ -144,6 +144,8 @@ Para esta reunión, se tratan los siguientes puntos:
 
 Tras exponer nuestra duda sobre el número de funcionalidades a implementar de manera necesaria al profesor, nos ha dicho que la única condición es que implementemos como mínimo seis casos de uso (1 por integrante del equipo). También ha sugerido el uso de un supuesto en el que a cada caso de uso se le puedan mapear varios requisitos. Por tanto, hemos decidido tomar el enfoque respecto a los requisitos de los subgrupos de Ana y Ángel y de Javier y Enrique, siendo los requisitos propuestos por Aitor e Israel más cercanos a los casos de uso que a los requisitos. Por tanto, cada requisito se corresponderá con una única funcionalidad, y varios de ellos podrán estar mapeados al mismo requisito.
 
+***
+
 **2. REVISIÓN DE LO PROPUESTO HASTA EL MOMENTO.**
 
 Tras consultar nuestra duda, hemos realizado los siguientes cambios en consecuencia a la respuesta del profesor:
@@ -156,6 +158,70 @@ Debido a que no tenemos por qué implementar todas las funcionalidades, hemos de
 Se ha debatido también sobre la forma en la que implementaremos la funcionalidad de "red social" de la aplicación, a lo que los seis integrantes han coincidido en el uso de comentarios y valoraciones por medio de 1 a 5 estrellas.
 
 Por último, se ha decidido que la planificación que realicen los subgrupos encargados de esta tarea sea con una fecha final del proyecto del 14/12, con el objetivo de tener un margen de una semana respecto a la entrega en el caso de que ocurran retrasos.
+
+***
+
+**3. DUDAS Y PETICIONES.**
+
+En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
+
+***
+
+# Reunión #4. 02/11/2022.
+
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 90 minutos.
+
+***
+
+Para esta reunión, se tratan los siguientes puntos:
+
+1. Revisión del diagrama de requisitos y de casos de uso general.
+2. Revisión de las planificaciones.
+3. Dudas y peticiones.
+
+***
+
+**1. REVISIÓN DEL DIAGRAMA DE CASOS DE USO GENERAL.**
+
+Los subgrupos encargados de la planificación (Ana y Ángel Luis, y Aitor e Israel) han expuesto los siguientes problemas en el diagrama de casos de uso realizado por el subgrupo de Enrique y Javier:
+
+* No aparece la parte del servidor en el diagrama. Por tanto, no se refleja la arquitectura cliente/servidor.
+* No aparece ningún caso de uso referente a la gestión de la interacción mediante comentarios en los dueños de negocios, sino que se traza este requisito a otro caso de uso que no le corresponde. Además, en los peregrinos no hay tampoco un caso de uso para la interacción por comentarios, y no se trazan los requisitos correspondientes a ningún caso de uso.
+* Decidimos definir seis casos de uso en la reunión anterior, pero se ha definido un número mayor de ellos.
+
+Por ello, todos los integrantes han decidido que el subgrupo de Enrique y Javier corrija los errores y entregue la nueva versión del diagrama con una fecha límite del sábado 29/10, día en el que tendremos una reunión extraordinaria para revisar la nueva versión.
+
+Se ha debatido también sobre las posibles correcciones a estos errores, y ha surgido una cuestión importante sobre el diseño de la aplicación. Se ha discutido cuál de los siguientes enfoques tomar:
+
+1. Una única aplicación cliente con todas las funcionalidades, pero de las cuales solo estarán disponibles al usuario las que a su rol correspondan, lo que dependerá del caso de uso de la autenticación.
+2. Una aplicación cliente para cada rol de usuario, cada una de ellas contando únicamente con las funcionalidades que le correspondan.
+
+Tras debatirlo, los seis integrantes han decidido adoptar el primer enfoque. Aunque pueda resultar más complejo modificar el diagrama de casos de uso por las dependencias con la autenticación, creemos que agrupar todas las funcionalidades en una única aplicación cliente es una mejor opción.
+
+***
+
+**2. REVISIÓN DE LAS PLANIFICACIONES.**
+
+Tanto el subgrupo de Aitor e Israel como el de Ana y Ángel Luis han expuesto sus planificaciones para el proyecto al resto de integrantes. Aun con sus diferencias, ambas planificaciones eran bastante similares tanto en las prioridades de los casos de uso como en la distribución de las horas invertidas en el proyecto. La principal diferencia entre las dos ha sido:
+
+* La realizada por Ana y Ángel es mostrada en una tabla con las horas correspondientes a las iteraciones y sus diferentes disciplinas, junto con otra tabla para la agenda.
+* La realizada por Aitor e Israel combina tanto la distribución de las horas como la agenda en un único diagrama, que muestra la paralelización de las tareas a realizar.
+
+Todos los integrantes han coincidido en que la planificación de Aitor e Israel es más clara y entendible, por lo que será la que se seguirá para el proyecto. También se han decidido las siguientes modificaciones a realizar por el grupo de Aitor e Israel sobre su planificación de cara a la siguiente reunión (sábado 29/10):
+
+* No se muestra el total de horas de esfuerzo y el precio por iteración. Deben añadirlo.
+* Empezar a trabajar el 8/10 en lugar del 2/10, para dar tiempo a que se corrija el diagrama de casos de uso general.
+* La planificación se ha hecho pensando en tres aplicaciones cliente, una por cada rol. Por la decisión de usar una única aplicación cliente, se deben unificar las tablas.
+
+Además, nos hemos dado cuenta de que nos falta el siguiente supuesto para la planificación, que añadimos ahora:
+
+* La unidad base de trabajo será la hora.
+
+Finalmente, se ha decidido que se cree una página de la wiki para cada iteración, además de la de las actas de reuniones.
+
+***
 
 **3. DUDAS Y PETICIONES.**
 
