@@ -226,3 +226,48 @@ Finalmente, se ha decidido que se cree una página de la wiki para cada iteraci�
 **3. DUDAS Y PETICIONES.**
 
 En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
+
+***
+
+# Reunión #5. 05/11.
+
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 120 minutos.
+
+***
+
+Para esta reunión, se tratan los siguientes puntos:
+
+1. Revisión del diagrama de casos de uso general y planificación modificados.
+2. Control de versiones de las diferentes partes del proyecto.
+3. Creación del proyecto en Maven.
+4. Dudas y peticiones.
+
+***
+
+**1. REVISIÓN DEL DIAGRAMA DE CASOS DE USO GENERAL Y PLANIFICACIÓN MODIFICADOS.**
+
+El subgrupo de Enrique y Javier ha mostrado el diagrama de casos de uso modificado al resto de integrantes, y todos han dado su aprobación a la versión. La única cuestión sobre él debatida en la reunión ha sido la manera de representar que el caso de uso referente a la interacción por comentarios está presente para los roles de dueño de negocio y peregrino. Se ha decidido entre todos los integrantes representarlo mediante una relación _extend_. Por tanto, se define esta versión como la cual será la base para el proyecto (aunque, como siempre, puede estar sujeta a futuras modificaciones).
+
+Respecto a la planificación, nos hemos dado cuenta de un problema importante. Aunque las disciplinas de la segunda iteración no empiezan hasta que se han terminado las correspondientes de la primera iteración, está última (que corresponde a la línea base) en global sí que es solapada por otras iteraciones, lo que no sigue el Proceso Unificado de Desarrollo. Sin embargo, hemos estimado la duración del proyecto sin solaparla y nos es imposible terminar para la fecha de entrega establecida, a no ser que se recorten drásticamente las horas estimadas para las tareas del proyecto, dando lugar a una planificación muy alejada de un proyecto de desarrollo de software real.
+
+Por ser una cuestión fundamental para el proyecto, se ha decidido consultar esta duda con el profesor durante la clase de laboratorio el miércoles 09/11 a las 15:30, lo que contará como reunión. Cancelamos, por tanto, la reunión programada para el mismo miércoles a las 12:30, posponiéndola a la tarde.
+
+***
+
+**2. CONTROL DE VERSIONES DE LAS DIFERENTES PARTES DEL PROYECTO.**
+
+Se ha debatido sobre como controlar el progreso para las distintas disciplinas de las iteraciones a realizar. La implementación y las pruebas son claras: mediante _commits_ en el repositorio Git. Sin embargo, las disciplinas previas a ellas (requisitos, análisis y diseño) consisten de especificaciones y diagramas en el proyecto de Visual Paradigm. En lugar de mantener una copia del proyecto de Visual Paradigm en el repositorio y llevar su seguimiento con los _commits_ correspondientes, hemos decidido utilizar la funcionalidad de trabajo en equipo de Visual Paradigm, de manera que no tendremos problemas al trabajar en paralelo sobre el mismo archivo. Para llevar el seguimiento del trabajo al repositorio Git, agregaremos las especificaciones y diagramas de las distintas iteraciones en sus páginas de la wiki correspondientes.
+
+***
+
+**3. CREACIÓN DE UN PROYECTO MAVEN.**
+
+El resto de la reunión se ha utilizado para ver el proceso de creación de un proyecto de Maven en Eclipse y realizarlo en conjunto por todos los integrantes.
+
+***
+
+**4. DUDAS Y PETICIONES.**
+
+En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
