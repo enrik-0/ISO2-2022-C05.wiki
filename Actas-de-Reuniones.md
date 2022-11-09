@@ -254,6 +254,8 @@ Respecto a la planificación, nos hemos dado cuenta de un problema importante. A
 
 Por ser una cuestión fundamental para el proyecto, se ha decidido consultar esta duda con el profesor durante la clase de laboratorio el miércoles 09/11 a las 15:30, lo que contará como reunión. Cancelamos, por tanto, la reunión programada para el mismo miércoles a las 12:30, posponiéndola a la tarde.
 
+Se ha decidido también crear el agente (usaremos un patrón _Singleton_) en la primera iteración por ser parte de la línea base.
+
 ***
 
 **2. CONTROL DE VERSIONES DE LAS DIFERENTES PARTES DEL PROYECTO.**
