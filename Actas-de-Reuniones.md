@@ -273,3 +273,62 @@ El resto de la reunión se ha utilizado para ver el proceso de creación de un p
 **4. DUDAS Y PETICIONES.**
 
 En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
+
+***
+
+# Reunión #6. 09/11/2022.
+
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 80 min (duración de la clase).
+
+***
+
+Para esta reunión, que se ha realizado durante la clase del laboratorio de ISO2, se tratan los siguientes puntos:
+
+1. Gestión de calidad.
+2. Consulta de dudas sobre la planificación.
+3. Tareas a realizar.
+4. Dudas y peticiones.
+
+***
+
+**1. GESTIÓN DE CALIDAD.**
+
+El profesor ha explicado los distintos puntos que se piden realizar en la práctica en lo referente a gestión de calidad. Se deben implementar tres carácterísticas de calidad de software. Los integrantes del grupo han decidido trabajar sobre:
+
+1. Adecuación funcional.
+2. Mantenibilidad.
+3. Seguridad.
+
+La adecuación funcionalidad y la mantenibilidad son las características sobre las cuales se hace más hincapié en la actualidad, y la seguridad, además de ser fundamental, podemos implementarla sin retrasar mucho nuestra planificación.
+
+La manera en la que aseguraremos estas tres características será:
+
+1. Adecuación funcional: añadiremos un tiempo mayor para la disciplina de pruebas de las distintas iteraciones.
+2. Mantenibilidad: escribiremos un código lo suficientemente modularizado y claro. Esto ya lo tuvimos en cuenta al realizar la planificación, por lo que no implica nuevas modificaciones.
+3. Seguridad: implementaremos una autenticación de doble factor para la autenticación, por lo que aumentaremos las horas de esfuerzo estimadas para el caso de uso.
+
+Hemos decidido que el grupo de Aitor e Israel, que realizaron la planificación elegida, la modifiquen para mañana día 10 con estos cambios.
+
+***
+
+**2. CONSULTA DE DUDAS SOBRE LA PLANIFICACIÓN.**
+
+La cuestión expuesta en la reunión anterior ha sido transmitida al profesor, que nos ha dado el visto bueno para solapar las iteraciones mencionadas anteriormente, siempre y cuando una determinada disciplina de una iteración posterior no comience hasta que la misma disciplina de la iteración anterior no termine. Por ejemplo, la implementación del CDU2 no puede comenzar hasta que termine la implementación del CDU1.
+
+También nos hemos dado cuenta de que no validamos la planificación con el cliente. El cliente (el profesor) ha dado su aprobación a nuestra planificación actual (sin los cambios a realizar) en esta reunión. Por tanto, la planificación será, además de modificada para asegurar la calidad, retrasada para empezarla el día 10/11.
+
+***
+
+**3. TAREAS A REALIZAR.**
+
+Por tanto, el [_issue_ de la realización de la planificación](https://github.com/kik548/ISO2-2022-C05/issues/2) será reabierto y el subgrupo de Aitor e Israel realizarán las modificaciones indicadas en el apartado anterior con fecha límite del 10/11.
+
+***
+
+**4. DUDAS Y PETICIONES.**
+
+Todos los integrantes han propuesto cambiar la hora de las reuniones semanales a las 12:00 en lugar de a las 12:30, por compatibilidad de horarios. Se ha aprobado el cambio.
+
+También se ha pedido que se corrija un error en la redacción del acta de la reunión #2 cometido por el secretario, Israel: en el apartado 1, la rama _develop_ no iba a ser creada, sino que las ramas de las distintas iteraciones corresponden al desarrollo, y salen de la rama _main_. Esta rama no se mencionó en la reunión, por tanto se trata de un error.
