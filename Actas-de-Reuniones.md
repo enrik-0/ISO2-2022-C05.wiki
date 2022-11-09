@@ -83,8 +83,7 @@ Se ha convocado por tanto una reunión extraordinaria el mismo miércoles 26/10 
 Tras revisar la tarea asignada en la reunión anterior, se ha debatido acerca de las distintas ramas que existirán en nuestro repositorio, de cara a la gestión de configuración de nuestro proyecto. Los seis integrantes en conjunto han decidido que estas sean las siguientes:
 
 * Rama _main_.
-* Rama _develop_, a partir de la rama _main_, donde se llevará a cabo el desarrollo del proyecto.
-* Una rama por cada iteración, a partir de la rama _develop_, en cada una de las cuales se realizará el trabajo correspondiente a la iteración en cuestión.
+* Una rama por cada iteración, a partir de la rama _main_, en cada una de las cuales se realizará el trabajo correspondiente a la iteración en cuestión.
 * Una rama por cada subgrupo, a partir de cada una de las ramas de iteraciones, sobre las que trabajará el subgrupo que corresponda antes de la fusión de su trabajo con la rama de iteración.
 
 Como en las clases teóricas se acaba de comenzar con este tema, esta configuración de las ramas está sujeta a modificaciones conforme se avance en estos conceptos.
