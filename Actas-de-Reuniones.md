@@ -229,7 +229,7 @@ En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones 
 
 ***
 
-# Reunión #5. 05/11.
+# Reunión #5. 05/11/2022.
 
 **Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
 
