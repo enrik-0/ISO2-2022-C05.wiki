@@ -7,6 +7,7 @@ El caso de uso de gestionar negocio incluye varios requisitos funcionales:
 * Editar información de negocio.
 * Borrar información de negocio.
 * Mostrar información de negocio.
+
 Además incluye un requisito no funcional:
 * Los datos deben ser correctos.
 
