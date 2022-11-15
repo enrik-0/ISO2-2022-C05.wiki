@@ -16,7 +16,7 @@ El resultado se puede observar en el issue [#3](https://github.com/kik548/ISO2-2
 
 # Análisis
 
-Realizado y entregado por _Aitor Millán Trujillo_ y _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **15/11/2022**.
+Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **15/11/2022**.
 
 El caso de uso de gestionar etapa se traduce en las siguientes clases de análisis:
 
