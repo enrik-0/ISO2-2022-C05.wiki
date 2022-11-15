@@ -10,7 +10,9 @@ El caso de uso de gestionar etapa incluye varios requisitos funcionales, como:
 Estas acciones serán realizadas únicamente por un actor *peregrino* y tendrán tanto al sistema cliente como al servidor implicados.
 Para ello se requiere que el usuario haya iniciado sesión como un peregrino.
 
-El resultado se puede observar en el issue #3.
+El resultado se puede observar en el issue [#3](https://github.com/kik548/ISO2-2022-C05/issues/3).
+
+***
 
 # Análisis
 
