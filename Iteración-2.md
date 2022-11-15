@@ -13,13 +13,21 @@ Además incluye un requisito no funcional:
 
 Estas acciones son realizas únicamente por el actor negocio y tiene están involucrados tanto el sistema cliente como  servidor. Para ello es necesario que el usuario este autenticado como un negocio.
 
-El resultado puede encontrarse en el issue #8
+El resultado puede encontrarse en el issue [#8](https://github.com/kik548/ISO2-2022-C05/issues/8).
+
+***
 
 # Análisis
+
 ***
+
 # Diseño
+
 ***
+
 # Implementación
+
 ***
+
 # Pruebas
-***
+
