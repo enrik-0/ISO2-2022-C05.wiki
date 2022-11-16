@@ -8,7 +8,7 @@ Esta acción será realizada únicamente por un actor peregrino y tendrá tanto 
 
 Se requiere un servicio externo de geoposicionamiento.
 
-El resultado se puede observar en el issue #9.
+El resultado se puede observar en el issue [#9](https://github.com/kik548/ISO2-2022-C05/issues/9).
 
 # Análisis
 
