@@ -19,7 +19,27 @@ El resultado puede encontrarse en el issue [#8](https://github.com/kik548/ISO2-2
 
 # Análisis
 
-***
+Realizado y entregado por *Ángel Luis Rodríguez Martín-Palomino* y *Ana Toledano Franco* el **17/11/2022**.
+
+El caso de uso de gestionar negocio se traduce en las siguientes clases de análisis:
+
+* **Interfaz**:
+  * *IU_Negocio*: Representa la interfaz para el dueño del negocio.
+
+* **Control**:
+  * *ClienteMostrarInfo*: Representa la funcionalidad de ver la información de un negocio. Comprende la parte que se ejecutará en el cliente, y se relacionará con la parte de persistencia a través de ServidorMostrarInfo.
+  * *ServidorMostrarInfo*: Representa la funcionalidad de ver la información de un negocio en la parte del servidor, que accederá a la persistencia y se comunicará con ClienteMostrarInfo.
+  * *ClienteAñadirInfo*: Representa la funcionalidad de añadir la información de un negocio. Comprende la parte que se ejecutará en el cliente, y se relacionará con la parte de persistencia a través de ServidorAñadirInfo.
+  * *ServidorAñadirInfo*: Representa la funcionalidad de añadir la información de un negocio en la parte del servidor, que accederá a la persistencia y se comunicará con ClienteAñadirInfo.
+  * *ClienteEditarInfo*: Representa la funcionalidad de editar la información de un negocio. Comprende la parte que se ejecutará en el cliente, y se relacionará con la parte de persistencia a través de ServidorEditarInfo.
+  * *ServidorEditarInfo*: Representa la funcionalidad de editar la información de un negocio en la parte del servidor, que accederá a la persistencia y se comunicará con ClienteEditarInfo.
+  * *ClienteBorrarInfo*: Representa la funcionalidad de borrar la información de un negocio. Comprende la parte que se ejecutará en el cliente, y se relacionará con la parte de persistencia a través de ServidorBorrarInfo.
+  * *ServidorBorrarInfo*: Representa la funcionalidad de borrar la información de un negocio en la parte del servidor, que accederá a la persistencia y se comunicará con ClienteBorrarInfo.
+
+* **Entidad**:
+  * *Negocio*: Contendrá el estado, información y las acciones relativas a los negocios.
+
+El resultado se puede observar en el issue [#14](https://github.com/kik548/ISO2-2022-C05/issues/14).
 
 # Diseño
 
