@@ -49,7 +49,7 @@ GestorCamino: ClienteVerCamino, ServidorVerCamino
 Camino:Camino
 Etapa:Etapa
 
-El resultado se puede observar en [#5] 
+El resultado se puede observar en [#5](https://github.com/kik548/ISO2-2022-C05/issues/5)
 
 
 # Implementación
