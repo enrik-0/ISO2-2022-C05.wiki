@@ -1,6 +1,6 @@
 # Requisitos
 
-Realizado y entregado por _Enrique Javier Villar Cea_ e _Javier Rodríguez Castellano_ el **21/11/2022**.
+Realizado y entregado por _Enrique Javier Villar Cea_ y _Javier Rodríguez Castellano_ el **21/11/2022**.
 
 El caso de uso de mostrar estadísticas del sistema incluye los requisitos funcionales:
 
