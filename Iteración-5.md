@@ -18,7 +18,22 @@ El resultado se puede observar en el issue [#11](https://github.com/kik548/ISO2-
 
 # Análisis
 
-***
+
+Realizado y entregado por _Javier Rodríguez Castellano_ y _Enrique Javier Villar Cea_ el **23/11/2022**.
+
+El caso de uso de autenticar se traduce en las siguientes clases de análisis:
+
+* **Frontera**:
+    * _IU\_Login_. Representa la interfaz para el actor.
+* **Control**:
+    * _ClienteGestorLogin_. Representa la funcionalidad de autenticar al usuario. Comprende la parte que se ejecutará en el cliente, y se relacionará con la parte de persistencia a través de _ServidorGestorLogin_.
+    * _ServidorGestorLogin_. Representa la funcionalidad de autenticarse en la parte del servidor, que accederá a la persistencia y se comunicará con _ClienteGestorLogin_.
+* **Entidades**:
+    * _Peregrino_. Contendrá el estado y las acciones relativos a los peregrinos.
+    * _Negocio_. Contendrá el estado y las acciones relativos a los negocios.
+    * _Administrador_. Contendrá el estado y las acciones relativos a los administradores.
+
+El resultado se puede observar en el issue [#18](https://github.com/kik548/ISO2-2022-C05/issues/18).
 
 # Diseño
 
