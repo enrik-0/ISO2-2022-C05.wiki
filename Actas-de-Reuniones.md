@@ -331,3 +331,40 @@ Por tanto, el [_issue_ de la realización de la planificación](https://github.c
 Todos los integrantes han propuesto cambiar la hora de las reuniones semanales a las 12:00 en lugar de a las 12:30, por compatibilidad de horarios. Se ha aprobado el cambio.
 
 También se ha pedido que se corrija un error en la redacción del acta de la reunión #2 cometido por el secretario, Israel: en el apartado 1, la rama _develop_ no iba a ser creada, sino que las ramas de las distintas iteraciones corresponden al desarrollo, y salen de la rama _main_. Esta rama no se mencionó en la reunión, por tanto se trata de un error.
+
+***
+
+# Reunión #7. 20/11/2022.
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo.
+
+**No acuden a esta reunión:**: Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 30 minutos.
+
+Al no haber acudido a esta reunión el secretario (Israel), Aitor se ha encargado de anotar los principales puntos y decisiones tratados en la reunión, e Israel los ha desarrollado después.
+
+***
+
+Para la esta reunión, se tratan los siguientes asuntos:
+1. Fallos en las tablas de planificación.
+2. Revisión de lo realizado hasta ahora.
+3. Debate sobre ciertos aspectos de la planificación
+4. Dudas y peticiones.
+
+***
+
+**1. FALLOS EN LAS TABLAS DE PLANIFICACIÓN.**
+
+Respecto al fichero en Excel sobre la planificación, se han detectado errores menores: hay fallos en el formato (por ejemplo, el mes de noviembre abarca hasta el 6 de diciembre), y falta por incluir algún requisito (aunque se han tenido en cuenta para la planificación). Se han expuesto estas erratas y serán corregidas.
+
+***
+
+**2. REVISIÓN DE LO REALIZADO HASTA AHORA.**
+
+Se ha puesto el foco sobre el diseño referente a la iteración 1. En el diagrama realizado por Enrique y Javier faltan los atributos de las clases _Camino_ y _Etapa_ (puede verse en el issue [#5](https://github.com/kik548/ISO2-2022-C05/issues/5). Por tanto, este subgrupo deberá corregir los fallos. El subgrupo de Enrique y Javier, y el de Aitor e Israel, al que afecta directamente por ser el encargado de la implementación referente a la iteración 1, han acordado que no se retrasará la fecha de esta última entrega, ya que podrán realizar la implementación a tiempo aunque el diseño se haya retrasado respecto a la planificación.
+
+***
+
+**3. DUDAS Y PETICIONES.**
+
+Se han transmitido dudas sobre la posibilidad de que los diseños de las distintas iteraciones puedan verse en conflicto los unos sobre los otros, ya que en algunos se necesitará de clases realizadas en otros. Se ha debatido sobre ello, y se ha concluido que no sucederá, ya que en la planficación realizada los diseños dependientes de otros (es decir, con una prioridad posterior a otros) no se comienzan hasta que estos terminan.
