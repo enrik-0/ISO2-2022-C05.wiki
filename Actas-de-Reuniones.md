@@ -337,7 +337,7 @@ También se ha pedido que se corrija un error en la redacción del acta de la re
 # Reunión #7. 20/11/2022.
 **Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo.
 
-**No acuden a esta reunión:**: Israel Mateos Aparicio Ruiz Santa Quiteria.
+**No acuden a esta reunión:** Israel Mateos Aparicio Ruiz Santa Quiteria.
 
 **Duración:** 30 minutos.
 
@@ -348,8 +348,7 @@ Al no haber acudido a esta reunión el secretario (Israel), Aitor se ha encargad
 Para la esta reunión, se tratan los siguientes asuntos:
 1. Fallos en las tablas de planificación.
 2. Revisión de lo realizado hasta ahora.
-3. Debate sobre ciertos aspectos de la planificación
-4. Dudas y peticiones.
+3. Dudas y peticiones.
 
 ***
 
