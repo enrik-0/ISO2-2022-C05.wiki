@@ -1,0 +1,3 @@
+En esta página se describen incidencias encontradas que no se refieren a iteraciones en concreto, sino a aspectos del proyecto en global.
+
+* Durante la clase del laboratorio de la asignatura del 23/11 el profesor ha transmitido a los alumnos que cada _issue_ debe ser cerrado por la persona a la que se le ha asignado. Sin embargo, nosotros estamos gestionando los _issues_ de manera que el coordinador, Enrique, es el que los cierra todos. El coordinador ha propuesto reabrir todos los _issues_ cerrados hasta el momento y cerrarlos de nuevo de la manera correcta. Queda a la espera de tratarse en una posible tutoría con el profesor, que se ha solicitado para verlo, entre otros motivos.
