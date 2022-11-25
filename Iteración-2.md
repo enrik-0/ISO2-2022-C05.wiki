@@ -50,10 +50,10 @@ El caso de uso gestionar negocio se traduce en las siguientes clases de diseño 
    * *InterfazNegocio* con los métodos añadirInformacion, borrarInformacion, mostrarInformacion y editarInformacion. Se relaciona con la clase gestorNegocio de la capa de Servidor-Dominio.
 
 * **Servidor-Dominio**:
-   *GestorNegocio* con los métodos añadirInformacion, borrarInformacion, mostrarInformacion y editarInformacion. Se relaciona con la clase negocio de esta misma capa.
-   *Negocio* con los atributos nombre, descripcion, horario, abierto y contacto, y los metodos getter y setter de cada uno además de los métodos añadirInformacion, borrarInformacion, mostrarInformacion y editarInformacion. Se relaciona con el Agente de la capa Servidor-Persistencia.
+   * *GestorNegocio* con los métodos añadirInformacion, borrarInformacion, mostrarInformacion y editarInformacion. Se relaciona con la clase negocio de esta misma capa.
+   * *Negocio* con los atributos nombre, descripcion, horario, abierto y contacto, y los metodos getter y setter de cada uno además de los métodos añadirInformacion, borrarInformacion, mostrarInformacion y editarInformacion. Se relaciona con el Agente de la capa Servidor-Persistencia.
 * **Servidor-Persistencia**:
-   *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
+   * *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
 
 El resultado se puede observar en el issue [#17](https://github.com/kik548/ISO2-2022-C05/issues/17).
 
