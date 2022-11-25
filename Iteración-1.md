@@ -55,6 +55,27 @@ El resultado se puede observar en el issue [#5](https://github.com/kik548/ISO2-2
 
 # Implementación
 
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+* _InterfazPeregrinoEtapa_:
+    * 0.1.0: _verEtapa()_.
+    * 0.2.0: _planificarEtapa()_.
+    * 0.3.0: _verCamino()_.
+* _GestorEtapa_:
+    * 0.1.0: _verEtapa()_.
+    * 0.2.0: _planificarEtapa()_.
+* _GestorCamino_:
+    * 0.1.0: _verCamino()_.
+* _Etapa_:
+    * 0.1.0: atributos, _getters_ y _setters_.
+    * 0.2.0: _verEtapa()_.
+    * 0.3.0: _planificarEtapa()_.
+* _Camino_:
+    * 0.1.0: atributos, _getters_ y _setters_.
+    * 0.2.0: _verCamino()_.
+* _Agente_:
+    * 0.1.0: toda la funcionalidad.
+
 ***
 
 # Pruebas
