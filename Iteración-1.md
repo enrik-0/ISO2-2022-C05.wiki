@@ -41,16 +41,17 @@ El resultado se puede observar en el issue [#4](https://github.com/kik548/ISO2-2
 
 Realizado y entregado por _Javier Rodríguez Castellano_ y _Enrique Javier Villar Cea_ el **19/11/2022**.
 
-El caso de uso gestionar etapa se traduce a estas clases de diseño:
-clase de diseño: clases de análisis 
-InterfazPeregrinoEtapa: modela IU_Peregrino
-GestorEtapa:ClienteVerEtapa, ServidorVerEtapa, ClientePlanificarEtapa, ServidorPlanificarEtapa  
-GestorCamino: ClienteVerCamino, ServidorVerCamino
-Camino:Camino
-Etapa:Etapa
+El caso de uso "gestionar etapa" se traduce en estas clases de diseño:
 
-El resultado se puede observar en [#5](https://github.com/kik548/ISO2-2022-C05/issues/5)
+* _InterfazPeregrinoEtapa_. Modela la clase de análisis _IU_Peregrino_.
+* _GestorEtapa_. Modela las clases de análisis _ClienteVerEtapa_, _ServidorVerEtapa_, _ClientePlanificarEtapa_, _ServidorPlanificarEtapa_.
+* _GestorCamino_. Modela las clases de análisis _ClienteVerCamino, _ServidorVerCamino_.
+* _Camino_. Modela la clase de análisis _Camino_.
+* _Etapa_. Modela la clase de análisis _Etapa_.
 
+El resultado se puede observar en el issue [#5](https://github.com/kik548/ISO2-2022-C05/issues/5)
+
+***
 
 # Implementación
 
