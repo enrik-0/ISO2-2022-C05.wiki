@@ -55,6 +55,9 @@ El resultado se puede observar en el issue [#5](https://github.com/kik548/ISO2-2
 
 # Implementación
 
+
+Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **25/11/2022**.
+
 Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
 
 * _InterfazPeregrinoEtapa_:
