@@ -61,3 +61,5 @@ El resultado se puede observar en [#5](https://github.com/kik548/ISO2-2022-C05/i
 ***
 
 # Incidencias
+
+Durante la disciplina de implementación, el subgrupo encargado de ella (Aitor e Israel) se ha dado cuenta de que el proyecto de Maven había sido creado con un arquetipo incorrecto. Se ha resuelto este problema en el primer _commit_ de la rama de esta iteración ([enlace al _commit_](https://github.com/kik548/ISO2-2022-C05/commit/cf5e8efb0bd5c3f3a10f1ca504dfb72da7027c81)) para poder empezar a trabajar sobre el proyecto.
