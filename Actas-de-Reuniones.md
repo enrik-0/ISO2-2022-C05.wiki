@@ -367,3 +367,35 @@ Se ha puesto el foco sobre el diseño referente a la iteración 1. En el diagram
 **3. DUDAS Y PETICIONES.**
 
 Se han transmitido dudas sobre la posibilidad de que los diseños de las distintas iteraciones puedan verse en conflicto los unos sobre los otros, ya que en algunos se necesitará de clases realizadas en otros. Se ha debatido sobre ello, y se ha concluido que no sucederá, ya que en la planficación realizada los diseños dependientes de otros (es decir, con una prioridad posterior a otros) no se comienzan hasta que estos terminan.
+
+***
+
+# Reunión #8. 24/11/2022.
+**Acuden a esta reunión:** Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**No acuden a esta reunión:** Enrique Javier Villar Cea.
+
+**Duración:** 60 minutos.
+
+***
+
+Para la esta reunión, se tratan los siguientes asuntos:
+1. Resolución de dudas de cara a la implementación.
+2. Dudas y peticiones.
+
+***
+
+**1. RESOLUCIÓN DE DUDAS DE CARA A LA IMPLEMENTACIÓN.**
+
+Aitor e Israel, encargados de la implementación de la iteración 1, han expuesto sus dudas respecto a cómo implementar el diseño realizado por Enrique y Javier a los demás integrantes. Se ha debatido sobre los siguientes asuntos:
+
+1. **Forma de representar en el diseño realizado la separación entre las dos aplicaciones (cliente y servidor)**. Respecto a esto, se ha decidido separar las distintas clases del diagrama entre el cliente y el servidor, en lugar de realizar dos diagramas (uno por aplicación).
+2. **Separación de las clases entre el cliente y el servidor**. Sobre esto, se ha decidido que las clases de la interfaz pertenecerán al cliente y las demás al servidor, de manera que el servidor será el encargado de llevar toda la lógica y accesos a la BBDD de nuestro programa, liberando así al cliente de carga de trabajo. Por tanto, los métodos de la interfaz únicamente llamarán de manera remota a los de las clases de dominio del servidor.
+3. **Separación del diagrama de diseño en paquetes**. Nos hemos dado cuenta de que no se ha separado el diagrama en paquetes, por lo que se han separado en interfaz, dominio y presentación, el primero pertenenciente al cliente y los dos últimos al servidor.
+4. **Implementación de todo lo anterior en Maven**. Para mostrar mejor la separación de nuestro proyecto en dos aplicaciones, se ha decidido cambiar el proyecto Maven, que hasta el momento tendría un submódulo por iteración, a dos submódulos por iteración (uno para el cliente y otro para el servidor).
+
+***
+
+**2. DUDAS Y PETICIONES.**
+
+En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
