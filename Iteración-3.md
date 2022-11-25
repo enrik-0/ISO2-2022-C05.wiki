@@ -34,7 +34,20 @@ El resultado se puede observar en el issue [#15](https://github.com/kik548/ISO2-
 
 # Diseño
 
-***
+Realizado y entregado por *Ángel Luis Rodríguez Martín-Palomino* y *Ana Toledano Franco* el **25/11/2022**.
+
+El caso de uso buscar recurso se traduce en las siguientes clases de diseño organizadas en las capas de Presentación, dominio y persistencia:
+* **Cliente-Presentación**:
+   * *IU_BuscarRecursoPeregrino* con los métodos mostrarRecursos, buscarRecursos y buscarRecursosCercanos. Se relaciona con la clase gestorRecursos de la capa de Servidor-Dominio.
+
+* **Servidor-Dominio**:
+   *GestorRecursos* con los métodos mostrarRecursos, buscarRecursos y buscarRecursosCercanos. Se relaciona con la clase recurso de esta misma capa.
+   *Recurso* con los atributos nombre, descripcion, horario, direccion, contacto, disponibilidad y localizacion, y los metodos getter y setter de cada uno además del método obtenerLocalizacion y el constructor Recurso. Se relaciona con el Agente de la capa Servidor-Persistencia y la clase externa Google Maps.
+* **Servidor-Persistencia**:
+   *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
+* *En este caso de uso concreto hacemos uso del agente externo googleMaps marcado como la clase Google Maps agena a las capas y con el método getCoordenadas*
+
+El resultado se puede observar en el issue [#19](https://github.com/kik548/ISO2-2022-C05/issues/19).
 
 # Implementación
 
