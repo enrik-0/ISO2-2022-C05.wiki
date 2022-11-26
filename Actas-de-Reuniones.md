@@ -437,4 +437,4 @@ Se han asignado las taras de la siguiente manera:
 
 **3. APRECIACIONES.**
 
-Con este error, hemos aprendido que realizar la planificación de manera incorrecta supone arrastrar errores durante todo el proyecto. Gracias a que no estamos aún en una fase muy avanzada del proyecto y que este no es de una gran complejidad y longitud, podemos resolverlo con facilida, pero en proyectos reales de magnitudes mayores implicaría un gran sobreesfuerzo y, en consecuencia, un gran sobrecoste.
+Con este error, hemos aprendido que realizar la planificación de manera incorrecta supone arrastrar errores durante todo el proyecto. Gracias a que no estamos aún en una fase muy avanzada del proyecto y que este no es de una gran complejidad y longitud, podemos resolverlo con facilidad, pero en proyectos reales de magnitudes mayores implicaría un gran sobreesfuerzo y, en consecuencia, un gran sobrecoste.
