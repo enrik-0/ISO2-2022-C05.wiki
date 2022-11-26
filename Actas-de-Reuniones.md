@@ -435,6 +435,8 @@ Se han asignado las taras de la siguiente manera:
 1. _Añadir la tabla de fases al archivo Excel de la planificación, y posteriormente a la wiki_: a realizar por Aitor e Israel.
 2. _Añadir la trazabilidad entre diagramas e iteración-fase_: a realizar por todos los subgrupos, cada uno de los diagramas que hayan realizado.
 
+***
+
 **3. APRECIACIONES.**
 
 Con este error, hemos aprendido que realizar la planificación de manera incorrecta supone arrastrar errores durante todo el proyecto. Gracias a que no estamos aún en una fase muy avanzada del proyecto y que este no es de una gran complejidad y longitud, podemos resolverlo con facilidad, pero en proyectos reales de magnitudes mayores implicaría un gran sobreesfuerzo y, en consecuencia, un gran sobrecoste.
