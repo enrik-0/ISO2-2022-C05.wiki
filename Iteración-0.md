@@ -99,6 +99,10 @@ En la siguiente tabla se puede ver más claramente la distribución de la carga 
 
 <img width="350" alt="PUD Colores Grupos" src="https://user-images.githubusercontent.com/71361287/200969119-936cdc8b-42c6-4ef0-bab2-8c8bdb02af10.png">
 
+La división del proyecto en fases, añadida tras la reunión [#9](https://github.com/kik548/ISO2-2022-C05/wiki/Actas-de-Reuniones#reuni%C3%B3n-9-26112022), puede verse en la siguiente tabla:
+
+![PUD_Fases](https://user-images.githubusercontent.com/71361287/204090786-5578d2fd-e9cf-4080-8bff-ef228000ad95.png)
+
 Para ver más claramente las fechas límite de las tareas asignadas, se ha dibujado el siguiente calendario:
 
 <img width="723" alt="PUD Fechas" src="https://user-images.githubusercontent.com/71361287/200969120-8c967bbe-84a4-41ac-95ac-eb82c6fd63a4.png">
