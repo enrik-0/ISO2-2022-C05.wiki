@@ -399,3 +399,42 @@ Aitor e Israel, encargados de la implementación de la iteración 1, han expuest
 **2. DUDAS Y PETICIONES.**
 
 En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
+
+***
+
+# Reunión #9. 26/11/2022.
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 60 minutos.
+
+***
+
+Esta reunión es una reunión **URGENTE** convocada por el coordinador, Enrique, al darse cuenta de una incidencia de alta gravedad en el proyecto. Por tanto, los puntos a tratar son:
+
+1. Comunicación y resolución de incidencia con fases del proyecto.
+2. Asignación de tareas.
+3. Apreciaciones.
+
+***
+
+**1. COMUNICACIÓN Y RESOLUCIÓN DE INCIDENCIAS CON FASES DEL PROYECTO.**
+
+El coordinador, Enrique, ha comunicado a los demás integrantes mediante chat de WhatsApp la existencia de una incidencia grave en la planificación a los demás integrantes. Por tanto, ha convocado esta reunión de manera urgente.
+
+En la planificación del proyecto realizada en la iteración 0 no se incluyó la división en fases (inicio, elaboración, construcción y transición) del proyecto. Por este error, por tanto, llevamos arrastrando errores en todos los diagramas realizados hasta el momento al no haber asignado la fase en las especificaciones. No es un asunto complejo de resolver, ya que estamos ante un proyecto pequeño, pero se deben realizar las siguientes tareas de manera urgente para arreglarlo:
+
+1. Añadir la tabla de fases al archivo Excel de la planificación, y posteriormente a la wiki.
+2. Añadir la trazabilidad entre diagramas e iteración-fase.
+
+***
+
+**2. ASIGNACIÓN DE TAREAS.**
+
+Se han asignado las taras de la siguiente manera:
+
+1. _Añadir la tabla de fases al archivo Excel de la planificación, y posteriormente a la wiki_: a realizar por Aitor e Israel.
+2. _Añadir la trazabilidad entre diagramas e iteración-fase_: a realizar por todos los subgrupos, cada uno de los diagramas que hayan realizado.
+
+**3. APRECIACIONES.**
+
+Con este error, hemos aprendido que realizar la planificación de manera incorrecta supone arrastrar errores durante todo el proyecto. Gracias a que no estamos aún en una fase muy avanzada del proyecto y que este no es de una gran complejidad y longitud, podemos resolverlo con facilida, pero en proyectos reales de magnitudes mayores implicaría un gran sobreesfuerzo y, en consecuencia, un gran sobrecoste.
