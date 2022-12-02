@@ -39,7 +39,20 @@ El resultado se puede observar en el issue [#16](https://github.com/kik548/ISO2-
 
 # Diseño
 
-***
+Realizado y entregado por *Enrique Javier Villar Cea* y *Javier Rodriguez Castellano* el **26/11/2022**.
+
+El caso de uso gestionar comentario se traduce en las siguientes clases de diseño organizadas en las capas de Presentación, Dominio y Persistencia:
+* **Cliente-Presentación**:
+   * *IU_ComentariosPeregrino* con los métodos: verComentario, leerComentario y responderComentario. 
+   * *IU_ComentariosNegocio* con los métodos: verComentario y leerComentario. 
+
+Ambos se relacionan con la clase gestorComentarios de la capa de Dominio-Servidor.
+
+* **Servidor-Dominio**:
+   * *GestorComentarios* con los métodos añadirComentario, leerComentario y responderComentario. Se relaciona con la clase Comentario de esta misma capa.
+   * *Comentario* con los atributos fecha, horaEdicion, emisor, receptor, valoracion, cuerpo y recursos, y los metodos getter y setter de cada uno además de los métodos:  añadirComentario, leerComentario y el constructor responderComentario. Se relaciona con el Agente de la capa Servidor-Persistencia.
+* **Servidor-Persistencia**:
+   * *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
 
 # Implementación
 
