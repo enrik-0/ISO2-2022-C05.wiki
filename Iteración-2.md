@@ -59,7 +59,24 @@ El resultado se puede observar en el issue [#17](https://github.com/kik548/ISO2-
 
 # Implementación
 
-***
+Realizado y entregado por Javier Rodríguez Castellano y Enrique Javier Villar Cea el 02/12/2022.
 
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+InterfazNegocio:
+1.0.0:Funcionalidad.
+1.1.0: Estilo.
+
+Negocio:
+1.0.0:Funcionalidad.
+1.1.0: Estilo.
+
+GestorNegocio:
+1.0.0:Funcionalidad.
+1.1.0: Estilo.
+
+Agente:
+1.0.0:Funcionalidad.
+1.1.0: Estilo.
 # Pruebas
 
