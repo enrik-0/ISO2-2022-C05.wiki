@@ -55,25 +55,26 @@ Realizado y entregado por ***Javier Rodríguez Castellano*** y ***Enrique Javier
 
 Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
 
-IU_BuscarRecursoPeregrino:
-1.0.0: Funcionalidad.
-1.1.0: Referencias.
+* *_IU_BuscarRecursoPeregrino_*:
+   * 1.0.0: Funcionalidad.
+   * 1.1.0: Referencias.
 
-GestorRecursos:
-1.0.0: Funcionalidad.
-1.1.0: Referencias.
+* *_GestorRecursos_*:
+   * 1.0.0: Funcionalidad.
+   * 1.1.0: Referencias.
 
-Recurso:
-1.0.0: Funcionalidad.
-1.1.0: Referencias.
+* *_Recurso_*:
+   * 1.0.0: Funcionalidad.
+   * 1.1.0: Referencias.
 
-Google_Maps:
-1.0.0: Funcionalidad.
-1.1.0: Referencias.
+* *_Google_Maps_*:
+   * 1.0.0: Funcionalidad.
+   * 1.1.0: Referencias.
 
-Agente:
+* *Agente*:
+   * No hay modificaciones.
 
-No hay modificaciones.
+
 
 # Pruebas
 
