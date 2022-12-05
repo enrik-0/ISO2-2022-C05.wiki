@@ -51,7 +51,29 @@ El resultado se puede observar en el issue [#19](https://github.com/kik548/ISO2-
 
 # Implementación
 
-***
+Realizado y entregado por ***Javier Rodríguez Castellano*** y ***Enrique Javier Villar Cea*** el 05/12/2022.
+
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+IU_BuscarRecursoPeregrino:
+1.0.0: Funcionalidad.
+1.1.0: Referencias.
+
+GestorRecursos:
+1.0.0: Funcionalidad.
+1.1.0: Referencias.
+
+Recurso:
+1.0.0: Funcionalidad.
+1.1.0: Referencias.
+
+Google_Maps:
+1.0.0: Funcionalidad.
+1.1.0: Referencias.
+
+Agente:
+
+No hay modificaciones.
 
 # Pruebas
 
