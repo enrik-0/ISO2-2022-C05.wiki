@@ -41,6 +41,8 @@ El caso de uso de gestionar negocio se traduce en las siguientes clases de anál
 
 El resultado se puede observar en el issue [#14](https://github.com/kik548/ISO2-2022-C05/issues/14).
 
+***
+
 # Diseño
 
 Realizado y entregado por *Ángel Luis Rodríguez Martín-Palomino* y *Ana Toledano Franco* el **23/11/2022**.
@@ -56,6 +58,8 @@ El caso de uso gestionar negocio se traduce en las siguientes clases de diseño 
    * *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
 
 El resultado se puede observar en el issue [#17](https://github.com/kik548/ISO2-2022-C05/issues/17).
+
+***
 
 # Implementación
 
@@ -78,5 +82,16 @@ GestorNegocio:
 Agente:
 1.0.0:Funcionalidad.
 1.1.0: Estilo.
+
+***
+
 # Pruebas
 
+Realizado y entregado por _Aitor Millán Trujillo_ y _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **6/12/2022**.
+
+Simplemente se han simulado, creando las siguientes clases, cada una con un método que prueba el mismo de su clase correspondiente (no hacen nada):
+
+* _AgenteTest_ prueba la clase _Agente_.
+* _GestorNegocioTest_ prueba la clase _GestorNegocio_.
+* _NegocioTest_ prueba la clase _Negocio_.
+* _InterfazNegocioTest_ prueba la clase _InterfazNegocio_.
