@@ -43,7 +43,7 @@ El caso de uso "autenticar" se traduce en estas clases de diseño:
 
 * _InterfazLogin_. Modela la clase de análisis _IU_Login_.
 * _GestorLogin_. Modela las clases de análisis _ClienteGestorLogin_ y _ServidorGestorLogin_.
-* _Persona_. Modela las clases de análisis _Peregrino, _Negocio_ y _Administrador_.
+* _Persona_. Modela las clases de análisis _Peregrino_, _Negocio_ y _Administrador_.
 * _Agente_. Representa el acceso centralizado a la BBDD mediante el patrón _Singleton_.
 
 El resultado se puede observar en el issue [#24](https://github.com/kik548/ISO2-2022-C05/issues/24).
