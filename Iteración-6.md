@@ -41,7 +41,16 @@ El resultado se puede observar en el issue [#21](https://github.com/kik548/ISO2-
 
 # Diseño
 
-***
+Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **3/12/2022**.
+
+El caso de uso "consultar estadísticas" se traduce en estas clases de diseño:
+
+* _InterfazEstadisticas_. Modela la clase de análisis _IU\_Admin_.
+* _GestorEstadisticas_. Modela las clases de análisis _ClienteGestorEstadisticas_ y _ServidorGestorEstadisticas_.
+* _Estadistica_. Modela la clases de análisis _Estadisticas_.
+* _Agente_. Representa el acceso centralizado a la BBDD mediante el patrón _Singleton_.
+
+El resultado se puede observar en el issue [#27](https://github.com/kik548/ISO2-2022-C05/issues/27).
 
 # Implementación
 
