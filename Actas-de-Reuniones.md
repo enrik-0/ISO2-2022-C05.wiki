@@ -440,3 +440,28 @@ Se han asignado las taras de la siguiente manera:
 **3. APRECIACIONES.**
 
 Con este error, hemos aprendido que realizar la planificación de manera incorrecta supone arrastrar errores durante todo el proyecto. Gracias a que no estamos aún en una fase muy avanzada del proyecto y que este no es de una gran complejidad y longitud, podemos resolverlo con facilidad, pero en proyectos reales de magnitudes mayores implicaría un gran sobreesfuerzo y, en consecuencia, un gran sobrecoste.
+
+***
+
+# Reunión #10. 30/11/2022.
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 30 minutos.
+
+***
+
+Para la esta reunión, se tratan los siguientes asuntos:
+1. Resolución de duda acerca del análisis de la iteración 5.
+2. Dudas y peticiones.
+
+***
+
+**1. RESOLUCIÓN DE DUDA ACERCA DEL ANÁLISIS DE LA ITERACIÓN 5.**
+
+Durante la fase de diseño de la iteración 5, realizada por Aitor e Israel, se han encontrado con una duda respecto a las entidades definidas en el análisis por Enrique y Javier. No entendían por qué existía una entidad para cada actor, cuando tendrían los mismos atributos y métodos, en lugar de única clase "Persona". El subgrupo de Aitor e Israel ha expuesto que, visualizando ya la fase de implementación, no se podría instaciar una clase para un rol específico ya que hay que obtener primero el registro de la BBDD para saber qué rol es. Tras debatirlo con el grupo encargado del análisis, se ha decidido unificar las tres entidades en una única clase "Persona", lo que conformará una versión 1.1.0 del diagrama (ver issue [#24](https://github.com/kik548/ISO2-2022-C05/issues/24))
+
+***
+
+**2. DUDAS Y PETICIONES.**
+
+En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
