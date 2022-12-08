@@ -10,6 +10,8 @@ Se requiere un servicio externo de geoposicionamiento.
 
 El resultado se puede observar en el issue [#9](https://github.com/kik548/ISO2-2022-C05/issues/9).
 
+***
+
 # Análisis
 
 Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **19/11/2022**.
@@ -49,6 +51,8 @@ El caso de uso buscar recurso se traduce en las siguientes clases de diseño org
 
 El resultado se puede observar en el issue [#19](https://github.com/kik548/ISO2-2022-C05/issues/19).
 
+***
+
 # Implementación
 
 Realizado y entregado por ***Javier Rodríguez Castellano*** y ***Enrique Javier Villar Cea*** el 05/12/2022.
@@ -74,9 +78,19 @@ Las distintas clases implementadas y su versionado según las funcionalidades de
 * *Agente*:
    * No hay modificaciones.
 
-
+***
 
 # Pruebas
+
+Realizado y entregado por _Aitor Millán Trujillo_ y _Israel Mateos Aparicio Ruiz Santa Quiteria_ el 8/12/2022.
+
+Simplemente se han simulado, creando las siguientes clases, cada una con un método que prueba el mismo de su clase correspondiente (no hacen nada):
+
+* _AgenteTest_ prueba la clase _Agente_.
+* _Google\_MapsTest_ prueba la clase _Google\_Maps_.
+* _GestorRecursosTest_ prueba la clase _GestorRecursos_.
+* _RecursoTest_ prueba la clase _Recurso_.
+* _IU\_BuscarRecursoPeregrinoTest_ prueba la clase _IU\_BuscarRecursoPeregrino_.
 
 ***
 
