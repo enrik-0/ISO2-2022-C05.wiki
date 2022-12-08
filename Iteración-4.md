@@ -60,6 +60,15 @@ Ambos se relacionan con la clase gestorComentarios de la capa de Dominio-Servido
 
 # Pruebas
 
-***
+
+Realizado y entregado por _Enrique Javier Villar Cea_ y _Javier Rodriguez Castellano_ el **8/12/2022**.
+
+Se han creando las siguientes clases, cada una con un método que prueba el mismo de su clase correspondiente:
+
+* _AgenteTest_ prueba la clase _Agente_.
+* _IU_ComentariosPeregrinoTest_ prueba la clase _IU_ComentariosPeregrino_.
+* _IU_ComentariosNegocioTest_ prueba la clase _IU_ComentariosNegocio_.
+* _ComentarioTest_ prueba la clase _Comentario_.
+* _GestorComentariosTest_ prueba la clase _GestorComentarios_.
 
 # Incidencias
