@@ -82,8 +82,17 @@ Las distintas clases implementadas y su versionado según las funcionalidades de
 ***
 
 # Pruebas
+Realizado y entregado por *Ángel Luis Rodríguez Martín-Palomino* y *Ana Toledano Franco* el **1/12/2022**.
 
-***
+Se han creado las siguientes clases, cada una con tantos métodos de prueba como métodos tenga la clase:
+
+* *IU_InterfazPeregrinoEtapaTest*, prueba la clase IU_InterfazPeregrinoEtapa.
+* *GestorCaminosTest*, prueba la clase GestorCaminos.
+* *GestorEtapasTest*, prueba la clase GestorEtapas.
+* *CaminoTest*, prueba la clase Camino.
+* *EtapaTest*, prueba la clase Etapa.
+* *AgenteTest*, prueba la clase Agente.
+
 
 # Incidencias
 
