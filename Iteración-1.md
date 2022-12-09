@@ -93,6 +93,7 @@ Se han creado las siguientes clases, cada una con tantos métodos de prueba como
 * *EtapaTest*, prueba la clase Etapa.
 * *AgenteTest*, prueba la clase Agente.
 
+El resultado se puede observar en el issue [#7](https://github.com/kik548/ISO2-2022-C05/issues/7).
 
 # Incidencias
 
