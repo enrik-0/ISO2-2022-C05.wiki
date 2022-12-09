@@ -62,19 +62,19 @@ Las distintas clases implementadas y su versionado según las funcionalidades de
 
 * *_IU_ComentariosPeregrino_*:
    * 0.1.0: Funcionalidad.
-   * 1.1.0: Referencias.
+   * 0.2.0: Referencias.
 
 * *_IU_ComentariosNegocio_*:
    * 0.1.0: Funcionalidad.
-   * 1.1.0: Referencias.
+   * 0.2.0: Referencias.
 
 * *_GestorComentarios_*:
    * 0.1.0: Funcionalidad.
-   * 1.1.0: Referencias.
+   * 0.2.0: Referencias.
 
 * *_Comentario_*:
    * 0.1.0: Funcionalidad.
-   * 1.1.0: Referencias.
+   * 0.2.0: Referencias.
 
 * *Agente*:
    * No hay modificaciones.
