@@ -56,7 +56,29 @@ Ambos se relacionan con la clase gestorComentarios de la capa de Dominio-Servido
 
 # Implementación
 
-***
+Realizado y entregado por ***Ángel Luis Rodríguez Martín-Palomino*** y ***Ana Toledano Franco*** el 09/12/2022.
+
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+* *_IU_ComentariosPeregrino_*:
+   * 0.1.0: Funcionalidad.
+   * 1.1.0: Referencias.
+
+* *_IU_ComentariosNegocio_*:
+   * 0.1.0: Funcionalidad.
+   * 1.1.0: Referencias.
+
+* *_GestorComentarios_*:
+   * 0.1.0: Funcionalidad.
+   * 1.1.0: Referencias.
+
+* *_Comentario_*:
+   * 0.1.0: Funcionalidad.
+   * 1.1.0: Referencias.
+
+* *Agente*:
+   * No hay modificaciones.
+
 
 # Pruebas
 
