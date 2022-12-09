@@ -52,6 +52,25 @@ El resultado se puede observar en el issue [#24](https://github.com/kik548/ISO2-
 
 # Implementación
 
-***
+Realizado y entregado por ***Ángel Luis Rodríguez Martín-Palomino*** y ***Ana Toledano Franco*** el 09/12/2022.
+
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+* *_InterfazLogin_*:
+   * 0.1.0: Funcionalidad.
+   * 0.2.0: Referencias.
+
+* *_GestorLogin_*:
+   * 0.1.0: Funcionalidad.
+   * 0.2.0: Referencias.
+
+* *_Persona_*:
+   * 0.1.0: Funcionalidad.
+   * 0.2.0: Referencias.
+
+* *Agente*:
+   * No hay modificaciones.
+
+   *El resultado se puede observar en el issue [#35](https://github.com/kik548/ISO2-2022-C05/issues/35).
 
 # Pruebas
