@@ -12,7 +12,7 @@ El caso de uso de mostrar estadísticas del sistema incluye los requisitos funci
 
 Estas acciones serán realizadas por el actor _Administrador_.
 
-El resultado se puede observar en el issue [#12].
+El resultado se puede observar en el issue [#12](https://github.com/kik548/ISO2-2022-C05/issues/12).
 
 ***
 
