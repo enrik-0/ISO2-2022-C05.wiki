@@ -57,3 +57,13 @@ El resultado se puede observar en el issue [#27](https://github.com/kik548/ISO2-
 ***
 
 # Pruebas
+Realizado y entregado por *Ángel Luis Rodríguez Martín-Palomino* y *Ana Toledano Franco* el **14/12/2022**.
+
+Se han creado las siguientes clases, cada una con tantos métodos de prueba como métodos tenga la clase:
+
+* *InterfazEstadisticasTest*, prueba la clase InterfazEstadisticas.
+* *GestorEstadisticasTest*, prueba la clase GestorEstadisticas.
+* *EstadisticaTest*, prueba la clase Estadistica.
+* *AgenteTest*, prueba la clase Agente.
+
+El resultado se puede observar en el issue [#49](https://github.com/kik548/ISO2-2022-C05/issues/49).
