@@ -9,7 +9,6 @@ El caso de uso de mostrar estadísticas del sistema incluye los requisitos funci
 * Mostar número de peregrinos satisfechos.
 * Analizar reseñas
 
-
 Estas acciones serán realizadas por el actor _Administrador_.
 
 El resultado se puede observar en el issue [#12](https://github.com/kik548/ISO2-2022-C05/issues/12).
@@ -38,6 +37,7 @@ El caso de uso de **consultar estadísticas** se traduce en las siguientes clase
 
 El resultado se puede observar en el issue [#21](https://github.com/kik548/ISO2-2022-C05/issues/21).
 
+***
 
 # Diseño
 
@@ -52,7 +52,32 @@ El caso de uso "consultar estadísticas" se traduce en estas clases de diseño:
 
 El resultado se puede observar en el issue [#27](https://github.com/kik548/ISO2-2022-C05/issues/27).
 
+***
+
 # Implementación
+
+Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **13/12/2022**.
+
+Las distintas clases implementadas y su versionado según las funcionalidades de las mismas que se han ido añadiendo son las siguientes:
+
+* _InterfazEstadisticas_:
+    * 0.1.0: _verUsuariosSatisfechos()_.
+    * 0.2.0: _verUsoSistema()_.
+    * 0.3.0: _verNumeroNegocios()_.
+    * 0.4.0: _analisisResenas()_.
+* _GestorEstadisticas_:
+    * 0.1.0: _verUsuariosSatisfechos()_.
+    * 0.2.0: _verUsoSistema()_.
+    * 0.3.0: _verNumeroNegocios()_.
+    * 0.4.0: _analisisResenas()_.
+* _GestorEstadisticas_:
+    * 0.1.0: atributos, _getters_ y _setters_.
+    * 0.2.0: _verUsuariosSatisfechos()_.
+    * 0.3.0: _verUsoSistema()_.
+    * 0.4.0: _verNumeroNegocios()_.
+    * 0.5.0: _analisisResenas()_.
+* _Agente_:
+    * 0.1.0: toda la funcionalidad.
 
 ***
 
