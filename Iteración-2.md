@@ -40,6 +40,8 @@ El caso de uso de gestionar negocio se traduce en las siguientes clases de anál
   * *Negocio*: Contendrá el estado, información y las acciones relativas a los negocios.
 
 El resultado se puede observar en el issue [#14](https://github.com/kik548/ISO2-2022-C05/issues/14).
+![image](https://user-images.githubusercontent.com/114426390/208987560-00b67f04-d418-4e2c-a2fe-4ee20d746280.png)
+
 
 ***
 
