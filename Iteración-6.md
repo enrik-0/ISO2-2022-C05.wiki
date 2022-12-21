@@ -37,6 +37,9 @@ El caso de uso de **consultar estadísticas** se traduce en las siguientes clase
 
 El resultado se puede observar en el issue [#21](https://github.com/kik548/ISO2-2022-C05/issues/21).
 
+![image](https://user-images.githubusercontent.com/114426390/208988896-3c2b2b0a-df51-4aa4-84e5-5f18acb4b94c.png)
+
+
 ***
 
 # Diseño
