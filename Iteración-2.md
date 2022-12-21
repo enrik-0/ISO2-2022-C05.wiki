@@ -59,6 +59,8 @@ El caso de uso gestionar negocio se traduce en las siguientes clases de diseño 
 
 El resultado se puede observar en el issue [#17](https://github.com/kik548/ISO2-2022-C05/issues/17).
 
+![image](https://user-images.githubusercontent.com/114733104/208910806-41b0baa8-3a3a-408c-8283-aade160cefd4.png)
+
 ***
 
 # Implementación
