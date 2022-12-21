@@ -29,9 +29,17 @@ Diagrama de clases de análisis:
 
 <img width="635" alt="image" src="https://user-images.githubusercontent.com/71361287/208982268-db926738-eebe-4eb9-a42b-647785990553.png">
 
+Especificación del diagrama de clases de análisis:
+
+<img width="294" alt="image" src="https://user-images.githubusercontent.com/71361287/208983188-d1a698c2-aa4a-46a4-9f4b-273cd54c46e8.png">
+
 Diagrama de clases de diseño:
 
 <img width="771" alt="image" src="https://user-images.githubusercontent.com/71361287/208982399-c0fbc003-eff3-4a28-9189-47b228ccc151.png">
+
+Especificación del diagrama de clases de diseño:
+
+<img width="284" alt="image" src="https://user-images.githubusercontent.com/71361287/208983339-082dd9ca-50d6-421b-a4ac-f2a41674cc35.png">
 
 Subdiagramas del caso de uso (trazan los diagramas anteriores con el caso de uso):
 
