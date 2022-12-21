@@ -450,7 +450,7 @@ Con este error, hemos aprendido que realizar la planificación de manera incorre
 
 ***
 
-Para la esta reunión, se tratan los siguientes asuntos:
+Para esta reunión, se tratan los siguientes asuntos:
 1. Resolución de duda acerca del análisis de la iteración 5.
 2. Dudas y peticiones.
 
@@ -465,3 +465,34 @@ Durante la fase de diseño de la iteración 5, realizada por Aitor e Israel, se 
 **2. DUDAS Y PETICIONES.**
 
 En esta reunión no se han transmitido ni dudas sobre el proyecto ni peticiones respecto a él.
+
+***
+
+# Reunión #11. 21/12/2022.
+**Acuden a esta reunión:** Enrique Javier Villar Cea, Javier Rodríguez Castellano, Ana Toledano Franco, Ángel Luis Rodríguez Martín-Palomino, Aitor Millán Trujillo, Israel Mateos Aparicio Ruiz Santa Quiteria.
+
+**Duración:** 30 minutos.
+
+***
+
+Para esta reunión, se tratan los siguientes asuntos:
+1. Autoevaluación grupal.
+2. Tareas a realizar.
+
+***
+
+**1. AUTOEVALUACIÓN GRUPAL.**
+
+Durante la reunión, se han debatido los puntos de autoevaluación de manera grupal, y se han puesto en conjunto los distintos puntos de vista de los integrantes acerca de la autoevaluación del grupo y los consejos para los nuevos alumnos. No se expone lo decidido aquí por estar ya incluido en la página de la wiki correspondiente a la autoevaluación.
+
+***
+
+**2. TAREAS A REALIZAR.**
+
+Por último, se han expuesto las distintas tareas que faltan por realizar por los integrantes de cara a mañana (22/12), día de la entrega final.
+* Cada integrante hará su parte individual correspondiente de la autoevaluación.
+* Añadir a GitHub el fichero final de Visual Paradigm.
+* Terminar las prácticas de testing y mantenimiento y enlazar los repositorios en la wiki.
+* Añadir capturas de pantalla de los distintos diagramas a las páginas de la wiki correspondientes a cada iteración, de acuerdo con lo dicho por el profesor durante la última clase.
+* Añadir a la wiki una página acerca de la gestión de la calidad del proyecto.
+* Exponer en la parte de autoevaluación la trazabilidad de un requisito.
