@@ -37,6 +37,10 @@ El caso de uso de gestionar comentarios se traduce en las siguientes clases de a
 
 El resultado se puede observar en el issue [#16](https://github.com/kik548/ISO2-2022-C05/issues/16).
 
+
+![image](https://user-images.githubusercontent.com/114426390/208988592-9f0e913c-1a5b-40fa-8950-d61c45115476.png)
+
+
 # Diseño
 
 Realizado y entregado por *Enrique Javier Villar Cea* y *Javier Rodriguez Castellano* el **26/11/2022**.
