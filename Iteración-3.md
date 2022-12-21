@@ -51,6 +51,8 @@ El caso de uso buscar recurso se traduce en las siguientes clases de diseño org
 
 El resultado se puede observar en el issue [#19](https://github.com/kik548/ISO2-2022-C05/issues/19).
 
+![image](https://user-images.githubusercontent.com/114733104/208911061-d31aa4d0-da43-4513-8270-a93664148e50.png)
+
 ***
 
 # Implementación
