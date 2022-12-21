@@ -71,7 +71,7 @@ Las distintas clases implementadas y su versionado según las funcionalidades de
 * *Agente*:
    * No hay modificaciones.
 
-   *El resultado se puede observar en el issue [#35](https://github.com/kik548/ISO2-2022-C05/issues/35).
+El resultado se puede observar en el issue [#35](https://github.com/kik548/ISO2-2022-C05/issues/35).
 
 # Pruebas
 Realizado y entregado por _Enrique Javier Villar Cea_ y _Javier Rodriguez Castellano_ el **11/12/2022**.
