@@ -15,6 +15,29 @@ Sin embargo, hemos tenido fallos y siempre es posible mejorar ya que este, aunqu
 
 # Seguimiento de la traza de un requisito
 
+El requisito elegido para seguir su trazabilidad es el de "Autenticar".
+
+Requisito:
+
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/71361287/208981851-cb30c012-c4b2-41cd-ad19-ff6c04f32387.png">
+
+Trazabilidad en la especificación:
+
+<img width="316" alt="image" src="https://user-images.githubusercontent.com/71361287/208981999-0dbc9371-5679-4e8d-92c4-01946474e352.png">
+
+Diagrama de clases de análisis:
+
+<img width="635" alt="image" src="https://user-images.githubusercontent.com/71361287/208982268-db926738-eebe-4eb9-a42b-647785990553.png">
+
+Diagrama de clases de diseño:
+
+<img width="771" alt="image" src="https://user-images.githubusercontent.com/71361287/208982399-c0fbc003-eff3-4a28-9189-47b228ccc151.png">
+
+Subdiagramas del caso de uso (trazan los diagramas anteriores con el caso de uso):
+
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/71361287/208982612-dbb2ca0e-2260-49d5-8988-41b5674147da.png">
+
+
 ***
 
 # Autoevaluaciones individuales
