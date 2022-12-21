@@ -12,6 +12,8 @@ Para ello se requiere que el usuario haya iniciado sesión como un peregrino.
 
 El resultado se puede observar en el issue [#3](https://github.com/kik548/ISO2-2022-C05/issues/3).
 
+![image](https://user-images.githubusercontent.com/114733104/208910479-64c7735b-652f-4a57-8e55-7da06ba4d194.png)
+
 ***
 
 # Análisis
