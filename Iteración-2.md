@@ -15,6 +15,8 @@ Estas acciones son realizas únicamente por el actor negocio y tiene están invo
 
 El resultado puede encontrarse en el issue [#8](https://github.com/kik548/ISO2-2022-C05/issues/8).
 
+![image](https://user-images.githubusercontent.com/92325257/201520218-72e58e38-aaf8-4c1a-bf89-3455d3995b8a.png)
+
 ***
 
 # Análisis
