@@ -101,9 +101,7 @@ Creo que la nota que merezco es un **8,5** ya que considero haber realizado un b
 Podría ponerme más nota, como mucho un 9 tampoco hay que fliparse, alegando que el rol de coordinador es más duro que no serlo, pero, contando con que yo quería serlo desde el principio, el trabajo añadido no es comparable al de un proyecto real, además de tener múltiples fallos debido tanto a entender de forma incorrecta algunos elementos de maven, teóricos o del ámbito del proyecto, soy consciente que estos fallos pudieran haber provocado retrasos en condiciones más realistas.
 **2. QUÉ HE APRENDIDO.**
 He aprendido mucho más de lo que esperaba, como coordinador he aprendido que facilitar al equipo ver sus tareas próximas nos ayuda a ver un avance del proyecto, saber aumentar la moral del equipo en momentos difíciles, como desarrollador en java tengo sentimientos encontrados con maven ya que veo el gran potencial que tiene pero tiene una frontera para entrar a el muy difícil de sobrepasar sin pensar más de una vez "¿Por qué estoy haciendo esto? Si hacerlo normal sería mucho más fácil" conforme avanzas en el proyecto ves la "magia" de maven y lo tomas como un posible avance a realizar, trabajar en equipo con un planificación seria.
-## Israel
 
-En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
 
 Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
 
@@ -167,6 +165,9 @@ específicamente el del laboratorio en donde he tenido que realizar un proyecto,
 A lo largo del curso hemos tenido que realizar preguntas tipo de test de los distintos temas, lo cual creo que me ha ayudado para poder estudiar mas la asignatura ya que si no hubiera tenido que hacer esas preguntas lo mas probable es que no hubiera hecho ningún esfuerzo durante el curso.
 
 Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega del trabajo del laboratorio, ya que debido a su longitud creo que si algún grupo ha tenido un problema muy grabe podría serle muy difícil recuperarse para poder entregarlo en el tiempo previsto.
+## Israel
+
+En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
 # Consejos para próximos alumnos
 
 1. No os agobiéis, aunque parezcan unas prácticas muy trabajosas, mientras os ciñáis a la planificación y hagáis cosas coherentes aprobaréis.
