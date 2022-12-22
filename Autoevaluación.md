@@ -107,6 +107,37 @@ En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con I
 
 Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
 
+## Angel Luis
+**1. NOTA INDIVIDUAL.**
+Me evaluaría con un 8, porque he seguido el plan y creo que
+he contribuido con mi trabajo a que el proyecto salga adelante, pero si que es verdad
+que en algún momento podría haber sido más insistente con alguna idea para evitar
+ciertos contratiempos en el desarrollo.
+
+**2. QUÉ HE APRENDIDO.**
+En este trabajo he podido experimentar de primera mano como sería trabajar siguiendo
+una metodología que se aplica en desarrollos de proyectos reales. En concreto, he aprendido la **relevancia del trabajo en equipo** y la comunicación, ya que si no se trabaja así en un proyecto medianamente grande y complejo sería imposible que este se llevara a cabo.
+En este proyecto he podido ver además la importancia de tener unos compañeros en
+los que confiar, que sabes que harán su trabajo y lo entregarán en la fecha y forma
+que corresponde siguiendo siempre el plan, en la medida de lo posible.
+Además he podido comprobar la conveniencia de realizar una buena planificación y
+tener todo bien organizado y documentado desde un principio ya que esto hará que el
+desarrollo sea mucho más sencillo, pues en cada momento sabes lo que tienes que hacer.
+
+Otro aprendizaje muy útil que me he llevado en este proyecto ha sido el uso de 
+tecnologías como git y GitHub que, si bien ya conocía, me ha permitido profundizar en otros
+aspectos sobre los que no tenía tanto conocimiento como la organización del trabajo
+mediante issues, los _projects_ de GitHub o los Insights para obtener datos sobre el
+repositorio. Por lo que ahora tengo un mayor manejo con esta herramienta que sin duda
+me será de utilidad en mi futuro laboral. También he podido conocer un poco mejor
+otras tecnologías muy interesantes y útiles como JUnit para realizar tests y Maven.
+
+Por último la asignatura en general me ha parecido bastante interesante y sobre todo
+útil tanto la parte teórica como práctica ya que te permite obtener una visión más
+general sobre el desarrollo software y sus distintas metodologías y maneras de 
+gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, pienso que
+la asignatura está bien tal y como esta ahora y no cambiaría nada.
+
 ***
 
 # Evaluación de la asignatura
