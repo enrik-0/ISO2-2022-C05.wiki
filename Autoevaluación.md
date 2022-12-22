@@ -103,8 +103,6 @@ Podría ponerme más nota, como mucho un 9 tampoco hay que fliparse, alegando qu
 He aprendido mucho más de lo que esperaba, como coordinador he aprendido que facilitar al equipo ver sus tareas próximas nos ayuda a ver un avance del proyecto, saber aumentar la moral del equipo en momentos difíciles, como desarrollador en java tengo sentimientos encontrados con maven ya que veo el gran potencial que tiene pero tiene una frontera para entrar a el muy difícil de sobrepasar sin pensar más de una vez "¿Por qué estoy haciendo esto? Si hacerlo normal sería mucho más fácil" conforme avanzas en el proyecto ves la "magia" de maven y lo tomas como un posible avance a realizar, trabajar en equipo con un planificación seria.
 
 
-Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
-
 ## Angel Luis
 **1. NOTA INDIVIDUAL.**
 Me evaluaría con un 8, porque he seguido el plan y creo que
@@ -130,15 +128,30 @@ repositorio. Por lo que ahora tengo un mayor manejo con esta herramienta que sin
 me será de utilidad en mi futuro laboral. También he podido conocer un poco mejor
 otras tecnologías muy interesantes y útiles como JUnit para realizar tests y Maven.
 
-Por último la asignatura en general me ha parecido bastante interesante y sobre todo
-útil tanto la parte teórica como práctica ya que te permite obtener una visión más
-general sobre el desarrollo software y sus distintas metodologías y maneras de 
-gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, pienso que
-la asignatura está bien tal y como esta ahora y no cambiaría nada.
+## Ana
+**1. NOTA INDIVIDUAL.**
+Creo que la nota que merezco es un **8**, dado que he hecho mi parte en el trabajo y he aportado 
+todo lo que he podido teniendo en cuenta las circunstancias. También es cierto que no he estado 
+tan centrada en este proyecto como me gustaría y podría haber puesto más interés en su desarrollo.
+
+**2. QUÉ HE APRENDIDO.**
+Durante el desarrollo de este proyecto, me he dado cuenta del trabajo arduo de ser constante con 
+lo que haces, aparte de los estudios, aunque la tarea no sea complicada de hacer. También he aprendido 
+que la comunicación de un equipo más extenso que con los que hemos trabajado hasta tiene tanto su parte
+buena y mala. Por una parte tus compañeros pueden aportar puntos de vista diferentes a los tuyos y
+puedan apoyarte en disciplinas en las que ellos se desempeñan mejor, por otra parte la comunicación 
+se vuelve un caos y cuando hay un desacuerdo con cualquier cosa es más complicado de tratar.
+
+
 
 ***
 
 # Evaluación de la asignatura
+## Israel
+
+En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
+
+Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
 
 ## Aitor
 
@@ -165,12 +178,16 @@ específicamente el del laboratorio en donde he tenido que realizar un proyecto,
 A lo largo del curso hemos tenido que realizar preguntas tipo de test de los distintos temas, lo cual creo que me ha ayudado para poder estudiar mas la asignatura ya que si no hubiera tenido que hacer esas preguntas lo mas probable es que no hubiera hecho ningún esfuerzo durante el curso.
 
 Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega del trabajo del laboratorio, ya que debido a su longitud creo que si algún grupo ha tenido un problema muy grabe podría serle muy difícil recuperarse para poder entregarlo en el tiempo previsto.
-## Israel
-
-En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
 
 ## Angel Luis
-La asignatura en general me ha parecido bastante interesante y sobre todo útil tanto la parte teórica como práctica ya que te permite obtener una visión más general sobre el desarrollo software y sus distintas metodologías y maneras de gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, pienso que la asignatura está bien tal y como esta ahora y no cambiaría nada.
+La asignatura en general me ha parecido bastante interesante y sobre todo
+útil tanto la parte teórica como práctica ya que te permite obtener una visión más
+general sobre el desarrollo software y sus distintas metodologías y maneras de 
+gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, pienso que
+la asignatura está bien tal y como esta ahora y no cambiaría nada.
+
+## Ana
+
 
 # Consejos para próximos alumnos
 
