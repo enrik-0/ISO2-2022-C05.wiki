@@ -50,6 +50,20 @@ Subdiagramas del caso de uso (trazan los diagramas anteriores con el caso de uso
 
 # Autoevaluaciones individuales
 
+## Israel
+
+**1. NOTA INDIVIDUAL.**
+
+La nota que creo que me merezco es de un *8,5*. Creo que he hecho un buen trabajo, sobre todo con la wiki, de la que me he estado encargando. Además, también he entregado todas mis tareas a tiempo, y no he tenido problemas en comunicarme con mis compañeros: siempre que había un error lo he dicho, fuese mío o de los demás, he expuesto todas mis dudas, he dicho mi opinión acerca de todas las decisiones, etc. Sin embargo, creo que he podido mejorar muchas cosas. Por ejemplo, muchas tareas, aunque las he entregado a tiempo, las he dejado para el último día. Aunque son cosas sencillas, siempre surgen errores y dudas, y si lo hubiese hecho con algo de antelación hubiese sufrido menos estrés. También ha habido algunas veces que se me ha olvidado documentar pequeñas cosas en la wiki por dejarlas para después. Aun con esto, creo que he cumplido con todo lo que debía y he hecho un buen trabajo en general.
+
+**2. QUÉ HE APRENDIDO.**
+
+En particular, las cosas que he aprendido a las que más importancia les doy, o con las que me quedaré grabadas en la mente, son las siguientes:
+
+* La importancia y la dificultad de una buena planificación. Cuando realizamos la estimación de las horas y la agenda del proyecto, me di cuenta de lo complicado que es cuadrar las horas de los distintos desarrolladores para minimizar tanto el tiempo como el coste del proyecto. Además, aunque nosotros pudimos cumplir con la planificación establecida, si la hubiesemos hecho peor nos hubiera complicado todo el proyecto.
+* La utilidad y los problemas de Maven. Cuando me ha tocado implementar un caso de uso, me he tenido que pelear con Maven y las configuraciones para que todo se añadiese correctamente. Aunque casi lo acabo odiando, he visto que tiene mucha utilidad para organizar proyectos, sobre todo con los plugins de las prácticas de testing y mantenimiento.
+* La comunicación en equipo. Aunque siempre me ha gustado trabajar solo, creo que he mejorado mucho en este aspecto y he visto que es imposible trabajar en nuestro campo solo. Creo que esto es lo que más me va a ayudar, ya que el día de mañana cuando salgamos al mundo laboral tendremos que trabajar toda nuestra vida en equipo.
+
 ***
 
 # Evaluación de la asignatura
