@@ -177,7 +177,7 @@ específicamente el del laboratorio en donde he tenido que realizar un proyecto,
 
 A lo largo del curso hemos tenido que realizar preguntas tipo de test de los distintos temas, lo cual creo que me ha ayudado para poder estudiar mas la asignatura ya que si no hubiera tenido que hacer esas preguntas lo mas probable es que no hubiera hecho ningún esfuerzo durante el curso.
 
-Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega del trabajo del laboratorio, ya que debido a su longitud creo que si algún grupo ha tenido un problema muy grabe podría serle muy difícil recuperarse para poder entregarlo en el tiempo previsto.
+Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega del trabajo del laboratorio, ya que debido a su longitud creo que si algún grupo ha tenido un problema muy grave podría serle muy difícil recuperarse para poder entregarlo en el tiempo previsto.
 
 ## Angel Luis
 La asignatura en general me ha parecido bastante interesante y sobre todo
@@ -187,7 +187,13 @@ gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, piens
 la asignatura está bien tal y como esta ahora y no cambiaría nada.
 
 ## Ana
-
+La asignatura de ISO es una de mis favoritas, tanto ISO1 como ISO2. Aprecio mucho que en lo que se centra
+esta asignatura sea el trabajo y cómo mejorar nuestros proyectos para el futuro cercano cuando empecemos 
+a trabajar, sobre aprenderse completamente una teoría innecesaria en su mayoría. 
+En verdad más que la asignatura en sí, lo que más me ha gustado son los profesores, tanto por su actitud con los alumnos
+como por su trabajo, lo que hoy en día es raro encontrar en las Universidades.
+Si tuviese que cambiar algo de la asignatura, quizá reduciría el tiempo de las clases teóricas para incluir más ejercicios
+dado que aunque no tengan mucha utilidad para el examen si lo tendría para nuestro futuro profesional.
 
 # Consejos para próximos alumnos
 
