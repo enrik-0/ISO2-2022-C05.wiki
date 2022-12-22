@@ -99,13 +99,13 @@ Aunque es cierto que también he aprendido algo sobre Maven y la realización de
 
 **2. QUÉ HE APRENDIDO.**
 
-***
-
 ## Israel
 
 En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
 
 Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
+
+***
 
 # Evaluación de la asignatura
 
