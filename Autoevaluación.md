@@ -97,6 +97,18 @@ Aunque es cierto que también he aprendido algo sobre Maven y la realización de
 
 # Evaluación de la asignatura
 
+## Aitor
+
+En mi opinión la asignatura me ha gustado en general, en un primer momento la vi muy laboriosa y que nos iba a quitar mucho tiempo, pero nada más lejos de la realidad, si sigues los consejos de los profesores de hacer las cosas bien y con tiempo no se hace muy cuesta arriba.
+
+También es cierto que sientes que no estás haciendo las cosas bien, lo que te genera cierta inseguridad, pero la asignatura en parte trata de saber lidiar con estos problemas, por lo que me parece bien. Otra cosa que siento es que cuando explican algo nuevo te sientes muy abrumado por todos los cambios que supondrá al proyecto pero, nuevamente, si lo llevas todo bien no debería ser demasiado complicado.
+
+Los profesores también ayudan a que la asignatura sea haga más amena, ya que ver que realmente se preocupan cuando les cuentas tus problemas y que puedes comentarle sin miedo tus errores es algo de mucho alivio.
+
+Si tuviera que cambiar algo de la asignatura quizás sería la última parte de testing y mantenimiento, ya que se hace un poco lioso al principio el cambio de el programa que has hecho tú al programa que tengas que hacer, pero no lo veo un problema muy grande ya que no se puede evaluar de otra manera.
+
+En resumen, la asignatura me parece muy buena, y estoy muy contento con ella.
+
 ***
 
 # Consejos para próximos alumnos
