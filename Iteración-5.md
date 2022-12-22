@@ -85,6 +85,6 @@ Realizado y entregado por _Enrique Javier Villar Cea_ y _Javier Rodriguez Castel
 Clases realizadas para las pruebas:
 
 * _AgenteTest_ prueba la clase _Agente_.
-* _InterfazLoginTest__ prueba la clase _InterfazLogin_.
-* _PersonaTest__ prueba la clase _Persona_.
+* _InterfazLoginTest_ prueba la clase _InterfazLogin_.
+* _PersonaTest_ prueba la clase _Persona_.
 * _GestorLoginTest_ prueba la clase _GestorLogin_.
