@@ -168,6 +168,10 @@ Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega d
 ## Israel
 
 En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
+
+## Angel Luis
+La asignatura en general me ha parecido bastante interesante y sobre todo útil tanto la parte teórica como práctica ya que te permite obtener una visión más general sobre el desarrollo software y sus distintas metodologías y maneras de gestionar los distintos aspectos productivos de un proyecto. Por lo tanto, pienso que la asignatura está bien tal y como esta ahora y no cambiaría nada.
+
 # Consejos para próximos alumnos
 
 1. No os agobiéis, aunque parezcan unas prácticas muy trabajosas, mientras os ciñáis a la planificación y hagáis cosas coherentes aprobaréis.
