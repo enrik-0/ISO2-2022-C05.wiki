@@ -14,6 +14,8 @@ Estas acciones serán realizadas por el actor _Persona_ y tendrán tanto al clie
 
 El resultado se puede observar en el issue [#11](https://github.com/kik548/ISO2-2022-C05/issues/11).
 
+![image](https://user-images.githubusercontent.com/71361287/202170820-86600210-73f5-49ec-9c7c-454211853d6d.png)
+
 ***
 
 # Análisis
@@ -35,6 +37,8 @@ El caso de uso de autenticar se traduce en las siguientes clases de análisis:
 
 El resultado se puede observar en el issue [#18](https://github.com/kik548/ISO2-2022-C05/issues/18).
 
+![image](https://user-images.githubusercontent.com/92325257/203542151-5ad1b726-0ba5-4417-acac-2fb3ca84c885.png)
+
 # Diseño
 
 Realizado y entregado por _Aitor Millán Trujillo_ e _Israel Mateos Aparicio Ruiz Santa Quiteria_ el **29/11/2022**.
@@ -47,6 +51,8 @@ El caso de uso "autenticar" se traduce en estas clases de diseño:
 * _Agente_. Representa el acceso centralizado a la BBDD mediante el patrón _Singleton_.
 
 El resultado se puede observar en el issue [#24](https://github.com/kik548/ISO2-2022-C05/issues/24).
+
+![image](https://user-images.githubusercontent.com/91531456/204784139-21458b9a-e6da-4004-8b83-8006318095bd.png)
 
 ***
 
