@@ -13,6 +13,8 @@ Estas acciones serán realizadas por el actor _Administrador_.
 
 El resultado se puede observar en el issue [#12](https://github.com/kik548/ISO2-2022-C05/issues/12).
 
+![image](https://user-images.githubusercontent.com/92325257/203101012-a727d301-7316-4e32-b69d-04ab3fed14f3.png)
+
 ***
 
 # Análisis
@@ -54,6 +56,8 @@ El caso de uso "consultar estadísticas" se traduce en estas clases de diseño:
 * _Agente_. Representa el acceso centralizado a la BBDD mediante el patrón _Singleton_.
 
 El resultado se puede observar en el issue [#27](https://github.com/kik548/ISO2-2022-C05/issues/27).
+
+![image](https://user-images.githubusercontent.com/91531456/205464651-2327f718-3f1d-43d3-af0e-2fc22867f261.png)
 
 ***
 
