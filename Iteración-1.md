@@ -37,6 +37,7 @@ El caso de uso de gestionar etapa se traduce en las siguientes clases de anális
 
 El resultado se puede observar en el issue [#4](https://github.com/kik548/ISO2-2022-C05/issues/4).
 
+![image](https://user-images.githubusercontent.com/91531456/202001932-ee62f5e1-92c8-422d-930e-e78d1c7bf041.png)
 ***
 
 # Diseño
@@ -52,6 +53,8 @@ El caso de uso "gestionar etapa" se traduce en estas clases de diseño:
 * _Etapa_. Modela la clase de análisis _Etapa_.
 
 El resultado se puede observar en el issue [#5](https://github.com/kik548/ISO2-2022-C05/issues/5)
+
+![image](https://user-images.githubusercontent.com/92325257/202859456-0cc62149-481e-43cf-a1f7-884383ec8f07.png)
 
 ***
 
