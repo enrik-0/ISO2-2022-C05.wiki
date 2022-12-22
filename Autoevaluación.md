@@ -129,6 +129,13 @@ Para mi esta asignatura me ha abierto los ojos desde el principio los profesores
 En definitiva, una asignatura que además de hacernos avanzar como ingenieros nos hace crecer en nuestras aptitudes blandas.
 
 ## Javier
+
+Esta asignatura ha significado para mi un antes y un después, en primer lugar me parecía una asignatura que principalmente era aprender mucha teoría, sin embargo cuando pasaban los días me iba dando cuenta que esto no era del todo cierto, si bien si hay una gran parte de teoría lo principal es el trabajo, 
+específicamente el del laboratorio en donde he tenido que realizar un proyecto, el cual probablemente e ha sido el mas importante que he realizado por ahora en toda la carrera, esto se debe a que me ha ayudado ha entender como se realizan los trabajos en empresas reales, las distintas partes y como llevarlas a cabo. Además en lo personal la asignatura me ha ayudado ha mejorar la comunicación que tenia con los demás compañeros de grupo, ya que necesitaba hacerlo para poder trabajar.
+
+A lo largo del curso hemos tenido que realizar preguntas tipo de test de los distintos temas, lo cual creo que me ha ayudado para poder estudiar mas la asignatura ya que si no hubiera tenido que hacer esas preguntas lo mas probable es que no hubiera hecho ningún esfuerzo durante el curso.
+
+Si pudiera cambiar algo de la asignatura sería dar mas tiempo para la entrega del trabajo del laboratorio, ya que debido a su longitud creo que si algún grupo ha tenido un problema muy grabe podría serle muy difícil recuperarse para poder entregarlo en el tiempo previsto.
 # Consejos para próximos alumnos
 
 1. No os agobiéis, aunque parezcan unas prácticas muy trabajosas, mientras os ciñáis a la planificación y hagáis cosas coherentes aprobaréis.
