@@ -93,6 +93,12 @@ También me quedo con aprender a decir las cosas que creo que están mal, otras 
 
 Aunque es cierto que también he aprendido algo sobre Maven y la realización de pruebas en Java, considero que los dos puntos anteriores son los más importantes, pues esas habilidades sociales no se pueden entrenar por tu cuenta en casa, al contrario de Maven o pruebas con JUnit. Esto no quiere decir que no considere importante lo otro, pues Maven te ayuda a tener todo mucho más centralizado, y todo el entorno de pruebas y mantenimiento te ayudan a mantener un código más limpio y libre de errores.
 
+## Enrique
+
+**1. NOTA INDIVIDUAL.**
+
+**2. QUÉ HE APRENDIDO.**
+
 ***
 
 # Evaluación de la asignatura
@@ -108,6 +114,8 @@ Los profesores también ayudan a que la asignatura sea haga más amena, ya que v
 Si tuviera que cambiar algo de la asignatura quizás sería la última parte de testing y mantenimiento, ya que se hace un poco lioso al principio el cambio de el programa que has hecho tú al programa que tengas que hacer, pero no lo veo un problema muy grande ya que no se puede evaluar de otra manera.
 
 En resumen, la asignatura me parece muy buena, y estoy muy contento con ella.
+
+## Enrique
 
 ***
 
