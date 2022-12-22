@@ -102,7 +102,3 @@ Simplemente se han simulado, creando las siguientes clases, cada una con un mét
 * _GestorRecursosTest_ prueba la clase _GestorRecursos_.
 * _RecursoTest_ prueba la clase _Recurso_.
 * _IU\_BuscarRecursoPeregrinoTest_ prueba la clase _IU\_BuscarRecursoPeregrino_.
-
-***
-
-# Incidencias
