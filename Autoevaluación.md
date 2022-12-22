@@ -96,9 +96,11 @@ Aunque es cierto que también he aprendido algo sobre Maven y la realización de
 ## Enrique
 
 **1. NOTA INDIVIDUAL.**
+Creo que la nota que merezco es un **8,5** ya que considero haber realizado un buen trabajo dentro del proyecto sobre todo en mi rol de coordinador, donde yo he investigado las funciones de proyectos de Github, tras añadir esta función he notado una mejoría en la eficiencia del equipo, pero volviendo a mi, pienso que he realizado el trabajo en tiempo y forma, casi siempre, ya que múltiples veces, también por que cuestiono mucho las cosas, lo que provoca muchos debates en las reuniones.
 
+Podría ponerme más nota, como mucho un 9 tampoco hay que fliparse, alegando que el rol de coordinador es más duro que no serlo, pero, contando con que yo quería serlo desde el principio, el trabajo añadido no es comparable al de un proyecto real, además de tener múltiples fallos debido tanto a entender de forma incorrecta algunos elementos de maven, teóricos o del ámbito del proyecto, soy consciente que estos fallos pudieran haber provocado retrasos en condiciones más realistas.
 **2. QUÉ HE APRENDIDO.**
-
+He aprendido mucho más de lo que esperaba, como coordinador he aprendido que facilitar al equipo ver sus tareas próximas nos ayuda a ver un avance del proyecto, saber aumentar la moral del equipo en momentos difíciles, como desarrollador en java tengo sentimientos encontrados con maven ya que veo el gran potencial que tiene pero tiene una frontera para entrar a el muy difícil de sobrepasar sin pensar más de una vez "¿Por qué estoy haciendo esto? Si hacerlo normal sería mucho más fácil" conforme avanzas en el proyecto ves la "magia" de maven y lo tomas como un posible avance a realizar, trabajar en equipo con un planificación seria.
 ## Israel
 
 En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
@@ -122,9 +124,11 @@ Si tuviera que cambiar algo de la asignatura quizás sería la última parte de 
 En resumen, la asignatura me parece muy buena, y estoy muy contento con ella.
 
 ## Enrique
+Para mi esta asignatura me ha abierto los ojos desde el principio los profesores nos habéis insistido en "Esta es la asignatura en la que os valoramos por los fallos" al principio te choca esta idea pero cuando empieza el proyecto ves la razón, equivocarse para aprender una forma muy eficaz de aprender, pienso que la asignatura esta muy bien planteada ya que otras asignaturas deberían de aprender de esta, la asignatura adapta un proyecto anual a estos 3 meses que tenemos disponibles lo que es de admirar, todo conocimiento previo que tu tengas será de gran utilidad desde gitHub hasta como expresarte correctamente.
 
-***
+En definitiva, una asignatura que además de hacernos avanzar como ingenieros nos hace crecer en nuestras aptitudes blandas.
 
+## Javier
 # Consejos para próximos alumnos
 
 1. No os agobiéis, aunque parezcan unas prácticas muy trabajosas, mientras os ciñáis a la planificación y hagáis cosas coherentes aprobaréis.
