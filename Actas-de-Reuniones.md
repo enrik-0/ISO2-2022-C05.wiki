@@ -33,7 +33,7 @@ El trabajo durante todo el proyecto se dividirá en 3 subgrupos. Debido a que al
 
 **3. ASIGNACIÓN DE DÍA Y HORA PARA REUNIONES SEMANALES.**
 
-Tras poner en conjunto los horarios disponibles de cada uno de los integrantes, se ha decidido tener una reunión todas las semanas los miércoles a las 12:30. Se ha decidido también que este horario estará sujeto a posibles modificaciones, una vez comencemos nuestro flujo de trabajo y comprobemos si es suficiente tiempo, si todos los integrantes se mantienen disponibles y demás cuestiones. Se ha valorado la posibilidad de, en momentos puntuales, realizar una reunión más.
+Tras poner en conjunto los horarios disponibles de cada uno de los integrantes, se ha decidido tener una reunión todas las semanas los miércoles a las 12:00. Se ha decidido también que este horario estará sujeto a posibles modificaciones, una vez comencemos nuestro flujo de trabajo y comprobemos si es suficiente tiempo, si todos los integrantes se mantienen disponibles y demás cuestiones. Se ha valorado la posibilidad de, en momentos puntuales, realizar una reunión más.
 
 ***
 
