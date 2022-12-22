@@ -137,9 +137,9 @@ tan centrada en este proyecto como me gustaría y podría haber puesto más inte
 **2. QUÉ HE APRENDIDO.**
 Durante el desarrollo de este proyecto, me he dado cuenta del trabajo arduo de ser constante con 
 lo que haces, aparte de los estudios, aunque la tarea no sea complicada de hacer. También he aprendido 
-que la comunicación de un equipo más extenso que con los que hemos trabajado hasta tiene tanto su parte
-buena y mala. Por una parte tus compañeros pueden aportar puntos de vista diferentes a los tuyos y
-puedan apoyarte en disciplinas en las que ellos se desempeñan mejor, por otra parte la comunicación 
+que pertenecer a un equipo más extenso que con los que hemos trabajado hasta ahora tiene tanto su parte
+buena como mala. Por una parte tus compañeros pueden aportar puntos de vista diferentes a los tuyos y 
+apoyarte en disciplinas en las que ellos se desempeñan mejor, por otra parte la comunicación 
 se vuelve un caos y cuando hay un desacuerdo con cualquier cosa es más complicado de tratar.
 
 
@@ -149,7 +149,7 @@ se vuelve un caos y cuando hay un desacuerdo con cualquier cosa es más complica
 # Evaluación de la asignatura
 ## Israel
 
-En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviesemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
+En general, la asignatura me ha gustado mucho. Tenía una mala experiencia con ISO1, ya que no me había gustado nada y creía que esta iba a ser aún peor. Sin embargo, el hecho de trabajar como si estuviésemos en un proyecto real me ha parecido muy interesante, y creo que es la asignatura que más me ha aportado de momento de cara al mundo laboral.
 
 Veo bastante bien como está enfocada la asignatura, ya que los profesores nos guían pero no nos dicen exactamente las maneras de hacer las cosas, de manera que nosotros aprendemos a ser capaces de solventar nuestros fallos y proponer soluciones viables y que minimicen los retrasos, pensándolos nosotros mismos (ya que cuando comencemos a trabajar en proyectos reales, seremos nosotros los responsables de ello, y no tendremos profesores a los que recurrir).
 
