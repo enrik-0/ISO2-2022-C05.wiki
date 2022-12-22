@@ -68,12 +68,12 @@ En particular, las cosas que he aprendido a las que más importancia les doy, o 
 
 **1. NOTA INDIVIDUAL.**
 
-Considero que la nota debería tener es un 8. Debido al trabajo que he realizado a lo largo de este proyecto, he estado ayudando y apoyando siempre que he podido a mis compañeros. Además al realizar muchas tareas en parejas, en mi caso con Enrique nos hemos repartido nuestra parte de la wiki y demás trabajos de forma equitativa. No obstante creo que también he tenido fallos, sobre todo en la reuniones, ya que considero que podría haber aportado mas en distintas ocasiones.
+Considero que la nota que debería tener es un 8. Debido al trabajo que he realizado a lo largo de este proyecto, he estado ayudando y apoyando siempre que he podido a mis compañeros. Además al realizar muchas tareas en parejas, en mi caso con Enrique nos hemos repartido nuestra parte de la wiki y demás de forma equitativa. No obstante creo que también he tenido fallos, sobre todo en la reuniones, ya que considero que podría haber aportado mas en distintas ocasiones.
 
 **2. QUÉ HE APRENDIDO.**
 
 Principalmente  he aprendido como se realizan los proyectos mas grandes(con equipos mas grandes). Desde el punto inicial de la planificación hasta el mantenimiento, además de las herramientas que se utilizan como puede ser Maven o GitHub. Cuando inicié esta asignatura no sabia absolutamente nada de estos puntos.
-Además me ha ayudado a entender la importancia de la comunicación entre los encargados de las distintas partes de un proyecto. Pasar de proyectos pequeños a uno grande considero que era necesario para ver a que cosas mie voy a enfrentar en mi futuro laboral.
+Además me ha ayudado a entender la importancia de la comunicación entre los encargados de las distintas partes de un proyecto. Pasar de proyectos pequeños a uno grande considero que era necesario para ver a que cosas me voy a enfrentar en mi futuro laboral.
 ***
 
 # Evaluación de la asignatura
