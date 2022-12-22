@@ -12,7 +12,11 @@ El caso de uso Gestionar comentarios del actor PEREGRINO incluye un requisito fu
 
 * Añadir comentarios a negocios
 
-El resultado se puede observar en el issue #10.
+El resultado se puede observar en el issue [#10](https://github.com/kik548/ISO2-2022-C05/issues/10).
+
+![](https://user-images.githubusercontent.com/92325257/201968200-ec591535-9d1c-44b1-bb7a-c99bc97e07a7.png)
+
+![](https://user-images.githubusercontent.com/92325257/201968267-62ad1c5d-e780-416c-90e2-df7a35f9aafe.png)
 
 # Análisis
 
@@ -37,7 +41,6 @@ El caso de uso de gestionar comentarios se traduce en las siguientes clases de a
 
 El resultado se puede observar en el issue [#16](https://github.com/kik548/ISO2-2022-C05/issues/16).
 
-
 ![image](https://user-images.githubusercontent.com/114426390/208988592-9f0e913c-1a5b-40fa-8950-d61c45115476.png)
 
 
@@ -57,6 +60,10 @@ Ambos se relacionan con la clase gestorComentarios de la capa de Dominio-Servido
    * *Comentario* con los atributos fecha, horaEdicion, emisor, receptor, valoracion, cuerpo y recursos, y los metodos getter y setter de cada uno además de los métodos:  añadirComentario, leerComentario y el constructor responderComentario. Se relaciona con el Agente de la capa Servidor-Persistencia.
 * **Servidor-Persistencia**:
    * *Agente*, éste es común para todos los diseños del proyecto y contiene los atributos y métodos propios de un agente.
+
+El resultado puede observarse en el [#20](https://github.com/kik548/ISO2-2022-C05/issues/20).
+
+![](https://user-images.githubusercontent.com/66902553/204087128-a6f47f5d-1ab9-45cd-97e7-729fbc81d72f.png)
 
 # Implementación
 
