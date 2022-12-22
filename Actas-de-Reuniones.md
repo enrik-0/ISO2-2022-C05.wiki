@@ -33,7 +33,7 @@ El trabajo durante todo el proyecto se dividirá en 3 subgrupos. Debido a que al
 
 **3. ASIGNACIÓN DE DÍA Y HORA PARA REUNIONES SEMANALES.**
 
-Tras poner en conjunto los horarios disponibles de cada uno de los integrantes, se ha decidido tener una reunión todas las semanas los miércoles a las 12:00. Se ha decidido también que este horario estará sujeto a posibles modificaciones, una vez comencemos nuestro flujo de trabajo y comprobemos si es suficiente tiempo, si todos los integrantes se mantienen disponibles y demás cuestiones. Se ha valorado la posibilidad de, en momentos puntuales, realizar una reunión más.
+Tras poner en conjunto los horarios disponibles de cada uno de los integrantes, se ha decidido tener una reunión todas las semanas los miércoles a las 12:30. Se ha decidido también que este horario estará sujeto a posibles modificaciones, una vez comencemos nuestro flujo de trabajo y comprobemos si es suficiente tiempo, si todos los integrantes se mantienen disponibles y demás cuestiones. Se ha valorado la posibilidad de, en momentos puntuales, realizar una reunión más.
 
 ***
 
@@ -69,10 +69,10 @@ Para esta reunión se tratan los siguientes asuntos:
 
 En la anterior reunión, se asignó a los 3 subgrupos que identificasen los requisitos funcionales de la aplicación. Al revisarlos, se han propuesto dos enfoques distintos:
 
-* Tanto el subgrupo de Ángel y Ana como el de Javier y Enrique han definido los requisitos teniendo en cuenta que cada requisito representa una única funcionalidad, dando lugar a una lista más extensa. Por tanto, de cara al diagrama de casos de uso, habría que suponer que un caso de uso podrá ser mapeado por uno o varios requisitos funcionales, con el objetivo de no tener una cantidad inviable de casos de uso y, por tanto, iteraciones.
-* El subgrupo de Aitor e Israel ha definido los requisitos agrupando varias funcionalidades similares en un único requisito, de manera cada requisito se mapeará en el diagrama de casos de uso a ún único caso de uso, con una cantidad asequible de ellos.
+* Tanto el subgrupo  1 como el 2 han definido los requisitos teniendo en cuenta que cada requisito representa una única funcionalidad, dando lugar a una lista más extensa. Por tanto, de cara al diagrama de casos de uso, habría que suponer que un caso de uso podrá ser mapeado por uno o varios requisitos funcionales, con el objetivo de no tener una cantidad inviable de casos de uso y, por tanto, iteraciones.
+* El subgrupo 3 ha definido los requisitos agrupando varias funcionalidades similares en un único requisito, de manera cada requisito se mapeará en el diagrama de casos de uso a un único caso de uso, con una cantidad asequible de ellos.
 
-Al debatir sobre ello, se nos ha presentado la duda de si es necesario implementar todos los requisitos del enunciado. Al ser esto determinante para el trabajo, pues una diferencia considerable en el número de casos de uso e iteraciones lo será también en la dUuración del proyecto, se ha acordado de forma unánime dejar este punto sin resolver por el momento.
+Al debatir sobre ello, se nos ha presentado la duda de si es necesario implementar todos los requisitos del enunciado. Al ser esto determinante para el trabajo, pues una diferencia considerable en el número de casos de uso e iteraciones lo será también en la duración del proyecto, se ha acordado de forma unánime dejar este punto sin resolver por el momento.
 
 Se ha convocado por tanto una reunión extraordinaria el mismo miércoles 26/10 a las 15:30, durante la clase de laboratorio de la asignatura. En ella, resolveremos la duda con el profesor y tomaremos una decisión.
 
@@ -112,15 +112,15 @@ También se ha dado una idea de la línea base de la arquitectura, que correspon
 
 De cara a la siguiente semana, se ha decidido que se tenga lista la planificación completa del proyecto: estimación de esfuerzos y costes, y agenda. Para ello es necesario el diagrama de casos de uso de la aplicación, por lo que se deberá realizar previo a la planificación también. La asignación de tareas elegida es la siguiente:
 
-* El subgrupo de Javier y Enrique realizarán la lista de requisitos, tras consultar las dudas en la reunión extraordinaria con el profesor, y el diagrama de casos de uso general. La fecha máxima de entrega se ha fijado para el viernes 28/10, para que los otros subgrupos tengan tiempo suficiente para realizar la planificación.
-* El subgrupo de Ana y Ángel y el de Aitor e Israel realizarán, de manera independiente, la planificación del proyecto. En la reunión del 2/11 se debatirán sobre las dos versiones y se pondrán en conjunto, disminuyendo así la posibilidad de cometer fallos en una parte tan determinante para el proyecto como lo es su planificación.
+* El subgrupo 1 realizarán la lista de requisitos, tras consultar las dudas en la reunión extraordinaria con el profesor, y el diagrama de casos de uso general. La fecha máxima de entrega se ha fijado para el viernes 28/10, para que los otros subgrupos tengan tiempo suficiente para realizar la planificación.
+* El subgrupo de 2 y el 3 realizarán, de manera independiente, la planificación del proyecto. En la reunión del 2/11 se debatirán sobre las dos versiones y se pondrán en conjunto, disminuyendo así la posibilidad de cometer fallos en una parte tan determinante para el proyecto como lo es su planificación.
 
-El subgrupo de Javier y Enrique comenzará a trabajar en su tarea tras la reunión del mismo miércoles 26/10 a las 15:30, y los otros subgrupos comenzarán a trabajar en su tarea una vez estos terminen el diagrama de casos de uso general, el viernes 28/10.
+El subgrupo de 1 comenzará a trabajar en su tarea tras la reunión del mismo miércoles 26/10 a las 15:30, y los otros subgrupos comenzarán a trabajar en su tarea una vez estos terminen el diagrama de casos de uso general, el viernes 28/10.
 
 ***
 
 **5. DUDAS Y PETICIONES.**
-Se ha expuesto al duda sobre el número de requisitos implementados mencionada en el primer punto (**1. Revisión de los requisitos identificados**), que será transmitida al profesor en una reunión extraordinara que tendrá lugar durante la clase del laboratorio de la asignatura.
+Se ha expuesto al duda sobre el número de requisitos implementados mencionada en el primer punto (**1. Revisión de los requisitos identificados**), que será transmitida al profesor en una reunión extraordinaria que tendrá lugar durante la clase del laboratorio de la asignatura.
 
 ***
 
@@ -141,7 +141,7 @@ Para esta reunión, se tratan los siguientes puntos:
 
 **1. CONSULTA DE DUDAS CON EL PROFESOR.**
 
-Tras exponer nuestra duda sobre el número de funcionalidades a implementar de manera necesaria al profesor, nos ha dicho que la única condición es que implementemos como mínimo seis casos de uso (1 por integrante del equipo). También ha sugerido el uso de un supuesto en el que a cada caso de uso se le puedan mapear varios requisitos. Por tanto, hemos decidido tomar el enfoque respecto a los requisitos de los subgrupos de Ana y Ángel y de Javier y Enrique, siendo los requisitos propuestos por Aitor e Israel más cercanos a los casos de uso que a los requisitos. Por tanto, cada requisito se corresponderá con una única funcionalidad, y varios de ellos podrán estar mapeados al mismo requisito.
+Tras exponer nuestra duda sobre el número de funcionalidades a implementar de manera necesaria al profesor, nos ha dicho que la única condición es que implementemos como mínimo seis casos de uso (1 por integrante del equipo). También ha sugerido el uso de un supuesto en el que a cada caso de uso se le puedan mapear varios requisitos. Por tanto, hemos decidido tomar el enfoque respecto a los requisitos de los subgrupos 1 y 2, siendo los requisitos propuestos por el subgrupo 3 los más cercanos a los casos de uso que a los requisitos. Por tanto, cada requisito se corresponderá con una única funcionalidad, y varios de ellos podrán estar mapeados al mismo requisito.
 
 ***
 
@@ -184,13 +184,13 @@ Para esta reunión, se tratan los siguientes puntos:
 
 **1. REVISIÓN DEL DIAGRAMA DE CASOS DE USO GENERAL.**
 
-Los subgrupos encargados de la planificación (Ana y Ángel Luis, y Aitor e Israel) han expuesto los siguientes problemas en el diagrama de casos de uso realizado por el subgrupo de Enrique y Javier:
+Los subgrupos encargados de la planificación (2, y 3) han expuesto los siguientes problemas en el diagrama de casos de uso realizado por el subgrupo 1:
 
 * No aparece la parte del servidor en el diagrama. Por tanto, no se refleja la arquitectura cliente/servidor.
 * No aparece ningún caso de uso referente a la gestión de la interacción mediante comentarios en los dueños de negocios, sino que se traza este requisito a otro caso de uso que no le corresponde. Además, en los peregrinos no hay tampoco un caso de uso para la interacción por comentarios, y no se trazan los requisitos correspondientes a ningún caso de uso.
 * Decidimos definir seis casos de uso en la reunión anterior, pero se ha definido un número mayor de ellos.
 
-Por ello, todos los integrantes han decidido que el subgrupo de Enrique y Javier corrija los errores y entregue la nueva versión del diagrama con una fecha límite del sábado 29/10, día en el que tendremos una reunión extraordinaria para revisar la nueva versión.
+Por ello, todos los integrantes han decidido que el subgrupo 1 corrija los errores y entregue la nueva versión del diagrama con una fecha límite del sábado 29/10, día en el que tendremos una reunión extraordinaria para revisar la nueva versión.
 
 Se ha debatido también sobre las posibles correcciones a estos errores, y ha surgido una cuestión importante sobre el diseño de la aplicación. Se ha discutido cuál de los siguientes enfoques tomar:
 
@@ -203,12 +203,12 @@ Tras debatirlo, los seis integrantes han decidido adoptar el primer enfoque. Aun
 
 **2. REVISIÓN DE LAS PLANIFICACIONES.**
 
-Tanto el subgrupo de Aitor e Israel como el de Ana y Ángel Luis han expuesto sus planificaciones para el proyecto al resto de integrantes. Aun con sus diferencias, ambas planificaciones eran bastante similares tanto en las prioridades de los casos de uso como en la distribución de las horas invertidas en el proyecto. La principal diferencia entre las dos ha sido:
+Tanto el subgrupo de 3 como el 2 han expuesto sus planificaciones para el proyecto al resto de integrantes. Aun con sus diferencias, ambas planificaciones eran bastante similares tanto en las prioridades de los casos de uso como en la distribución de las horas invertidas en el proyecto. La principal diferencia entre las dos ha sido:
 
-* La realizada por Ana y Ángel es mostrada en una tabla con las horas correspondientes a las iteraciones y sus diferentes disciplinas, junto con otra tabla para la agenda.
-* La realizada por Aitor e Israel combina tanto la distribución de las horas como la agenda en un único diagrama, que muestra la paralelización de las tareas a realizar.
+* La realizada por el subgrupo 2 es mostrada en una tabla con las horas correspondientes a las iteraciones y sus diferentes disciplinas, junto con otra tabla para la agenda.
+* La realizada por el subgrupo 3 combina tanto la distribución de las horas como la agenda en un único diagrama, que muestra la paralelización de las tareas a realizar.
 
-Todos los integrantes han coincidido en que la planificación de Aitor e Israel es más clara y entendible, por lo que será la que se seguirá para el proyecto. También se han decidido las siguientes modificaciones a realizar por el grupo de Aitor e Israel sobre su planificación de cara a la siguiente reunión (sábado 29/10):
+Todos los integrantes han coincidido en que la planificación del subgrupo 3 es más clara y entendible, por lo que será la que se seguirá para el proyecto. También se han decidido las siguientes modificaciones a realizar por el subgrupo 3 sobre su planificación de cara a la siguiente reunión (sábado 29/10):
 
 * No se muestra el total de horas de esfuerzo y el precio por iteración. Deben añadirlo.
 * Empezar a trabajar el 8/10 en lugar del 2/10, para dar tiempo a que se corrija el diagrama de casos de uso general.
@@ -247,7 +247,7 @@ Para esta reunión, se tratan los siguientes puntos:
 
 **1. REVISIÓN DEL DIAGRAMA DE CASOS DE USO GENERAL Y PLANIFICACIÓN MODIFICADOS.**
 
-El subgrupo de Enrique y Javier ha mostrado el diagrama de casos de uso modificado al resto de integrantes, y todos han dado su aprobación a la versión. La única cuestión sobre él debatida en la reunión ha sido la manera de representar que el caso de uso referente a la interacción por comentarios está presente para los roles de dueño de negocio y peregrino. Se ha decidido entre todos los integrantes representarlo mediante una relación _extend_. Por tanto, se define esta versión como la cual será la base para el proyecto (aunque, como siempre, puede estar sujeta a futuras modificaciones).
+El subgrupo 1 ha mostrado el diagrama de casos de uso modificado al resto de integrantes, y todos han dado su aprobación a la versión. La única cuestión sobre él debatida en la reunión ha sido la manera de representar que el caso de uso referente a la interacción por comentarios está presente para los roles de dueño de negocio y peregrino. Se ha decidido entre todos los integrantes representarlo mediante una relación _extend_. Por tanto, se define esta versión como la cual será la base para el proyecto (aunque, como siempre, puede estar sujeta a futuras modificaciones).
 
 Respecto a la planificación, nos hemos dado cuenta de un problema importante. Aunque las disciplinas de la segunda iteración no empiezan hasta que se han terminado las correspondientes de la primera iteración, está última (que corresponde a la línea base) en global sí que es solapada por otras iteraciones, lo que no sigue el Proceso Unificado de Desarrollo. Sin embargo, hemos estimado la duración del proyecto sin solaparla y nos es imposible terminar para la fecha de entrega establecida, a no ser que se recorten drásticamente las horas estimadas para las tareas del proyecto, dando lugar a una planificación muy alejada de un proyecto de desarrollo de software real.
 
@@ -294,7 +294,7 @@ Para esta reunión, que se ha realizado durante la clase del laboratorio de ISO2
 
 **1. GESTIÓN DE CALIDAD.**
 
-El profesor ha explicado los distintos puntos que se piden realizar en la práctica en lo referente a gestión de calidad. Se deben implementar tres carácterísticas de calidad de software. Los integrantes del grupo han decidido trabajar sobre:
+El profesor ha explicado los distintos puntos que se piden realizar en la práctica en lo referente a gestión de calidad. Se deben implementar tres características de calidad de software. Los integrantes del grupo han decidido trabajar sobre:
 
 1. Adecuación funcional.
 2. Mantenibilidad.
@@ -308,7 +308,7 @@ La manera en la que aseguraremos estas tres características será:
 2. Mantenibilidad: escribiremos un código lo suficientemente modularizado y claro. Esto ya lo tuvimos en cuenta al realizar la planificación, por lo que no implica nuevas modificaciones.
 3. Seguridad: implementaremos una autenticación de doble factor para la autenticación, por lo que aumentaremos las horas de esfuerzo estimadas para el caso de uso.
 
-Hemos decidido que el grupo de Aitor e Israel, que realizaron la planificación elegida, la modifiquen para mañana día 10 con estos cambios.
+Hemos decidido que el grupo 3, que realizaron la planificación elegida, la modifiquen para mañana día 10 con estos cambios.
 
 ***
 
@@ -322,7 +322,7 @@ También nos hemos dado cuenta de que no validamos la planificación con el clie
 
 **3. TAREAS A REALIZAR.**
 
-Por tanto, el [_issue_ de la realización de la planificación](https://github.com/kik548/ISO2-2022-C05/issues/2) será reabierto y el subgrupo de Aitor e Israel realizarán las modificaciones indicadas en el apartado anterior con fecha límite del 10/11.
+Por tanto, el [_issue_ de la realización de la planificación](https://github.com/kik548/ISO2-2022-C05/issues/2) será reabierto y el subgrupo 3 realizarán las modificaciones indicadas en el apartado anterior con fecha límite del 10/11.
 
 ***
 
@@ -360,7 +360,7 @@ Respecto al fichero en Excel sobre la planificación, se han detectado errores m
 
 **2. REVISIÓN DE LO REALIZADO HASTA AHORA.**
 
-Se ha puesto el foco sobre el diseño referente a la iteración 1. En el diagrama realizado por Enrique y Javier faltan los atributos de las clases _Camino_ y _Etapa_ (puede verse en el issue [#5](https://github.com/kik548/ISO2-2022-C05/issues/5). Por tanto, este subgrupo deberá corregir los fallos. El subgrupo de Enrique y Javier, y el de Aitor e Israel, al que afecta directamente por ser el encargado de la implementación referente a la iteración 1, han acordado que no se retrasará la fecha de esta última entrega, ya que podrán realizar la implementación a tiempo aunque el diseño se haya retrasado respecto a la planificación.
+Se ha puesto el foco sobre el diseño referente a la iteración 1. En el diagrama realizado por el subgrupo 1 faltan los atributos de las clases _Camino_ y _Etapa_ (puede verse en el issue [#5](https://github.com/kik548/ISO2-2022-C05/issues/5). Por tanto, este subgrupo deberá corregir los fallos. El subgrupo 1, y el 3, al que afecta directamente por ser el encargado de la implementación referente a la iteración 1, han acordado que no se retrasará la fecha de esta última entrega, ya que podrán realizar la implementación a tiempo aunque el diseño se haya retrasado respecto a la planificación.
 
 ***
 
@@ -387,7 +387,7 @@ Para la esta reunión, se tratan los siguientes asuntos:
 
 **1. RESOLUCIÓN DE DUDAS DE CARA A LA IMPLEMENTACIÓN.**
 
-Aitor e Israel, encargados de la implementación de la iteración 1, han expuesto sus dudas respecto a cómo implementar el diseño realizado por Enrique y Javier a los demás integrantes. Se ha debatido sobre los siguientes asuntos:
+El subgrupo 3, encargados de la implementación de la iteración 1, han expuesto sus dudas respecto a cómo implementar el diseño realizado por el subgrupo 1 a los demás integrantes. Se ha debatido sobre los siguientes asuntos:
 
 1. **Forma de representar en el diseño realizado la separación entre las dos aplicaciones (cliente y servidor)**. Respecto a esto, se ha decidido separar las distintas clases del diagrama entre el cliente y el servidor, en lugar de realizar dos diagramas (uno por aplicación).
 2. **Separación de las clases entre el cliente y el servidor**. Sobre esto, se ha decidido que las clases de la interfaz pertenecerán al cliente y las demás al servidor, de manera que el servidor será el encargado de llevar toda la lógica y accesos a la BBDD de nuestro programa, liberando así al cliente de carga de trabajo. Por tanto, los métodos de la interfaz únicamente llamarán de manera remota a los de las clases de dominio del servidor.
@@ -432,7 +432,7 @@ En la planificación del proyecto realizada en la iteración 0 no se incluyó la
 
 Se han asignado las taras de la siguiente manera:
 
-1. _Añadir la tabla de fases al archivo Excel de la planificación, y posteriormente a la wiki_: a realizar por Aitor e Israel.
+1. _Añadir la tabla de fases al archivo Excel de la planificación, y posteriormente a la wiki_: a realizar por el subgrupo 3.
 2. _Añadir la trazabilidad entre diagramas e iteración-fase_: a realizar por todos los subgrupos, cada uno de los diagramas que hayan realizado.
 
 ***
@@ -458,7 +458,7 @@ Para esta reunión, se tratan los siguientes asuntos:
 
 **1. RESOLUCIÓN DE DUDA ACERCA DEL ANÁLISIS DE LA ITERACIÓN 5.**
 
-Durante la fase de diseño de la iteración 5, realizada por Aitor e Israel, se han encontrado con una duda respecto a las entidades definidas en el análisis por Enrique y Javier. No entendían por qué existía una entidad para cada actor, cuando tendrían los mismos atributos y métodos, en lugar de única clase "Persona". El subgrupo de Aitor e Israel ha expuesto que, visualizando ya la fase de implementación, no se podría instaciar una clase para un rol específico ya que hay que obtener primero el registro de la BBDD para saber qué rol es. Tras debatirlo con el grupo encargado del análisis, se ha decidido unificar las tres entidades en una única clase "Persona", lo que conformará una versión 1.1.0 del diagrama (ver issue [#24](https://github.com/kik548/ISO2-2022-C05/issues/24))
+Durante la fase de diseño de la iteración 5, realizada por Aitor e Israel, se han encontrado con una duda respecto a las entidades definidas en el análisis por el subgrupo 1. No entendían por qué existía una entidad para cada actor, cuando tendrían los mismos atributos y métodos, en lugar de única clase "Persona". El subgrupo 3 ha expuesto que, visualizando ya la fase de implementación, no se podría instanciar una clase para un rol específico ya que hay que obtener primero el registro de la BBDD para saber qué rol es. Tras debatirlo con el grupo encargado del análisis, se ha decidido unificar las tres entidades en una única clase "Persona", lo que conformará una versión 1.1.0 del diagrama (ver issue [#24](https://github.com/kik548/ISO2-2022-C05/issues/24))
 
 ***
 
