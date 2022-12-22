@@ -74,6 +74,25 @@ Considero que la nota que debería tener es un 8. Debido al trabajo que he reali
 
 Principalmente  he aprendido como se realizan los proyectos mas grandes(con equipos mas grandes). Desde el punto inicial de la planificación hasta el mantenimiento, además de las herramientas que se utilizan como puede ser Maven o GitHub. Cuando inicié esta asignatura no sabia absolutamente nada de estos puntos.
 Además me ha ayudado a entender la importancia de la comunicación entre los encargados de las distintas partes de un proyecto. Pasar de proyectos pequeños a uno grande considero que era necesario para ver a que cosas me voy a enfrentar en mi futuro laboral.
+
+## Aitor
+
+**1. NOTA INDIVIDUAL.**
+
+Creo que la nota que me merezco es un **8.5**. En las reuniones siempre intentaba llevar un poco el hilo de los distintos puntos a tratar y siempre intentaba que todos dieran su opinión, consciente de que hay gente tímida que pueda no decir lo que opina por ello. También he entregado las cosas en fecha junto con mi compañero Israel, y nos hemos dividido bien el trabajo, nunca he sentido que uno esté haciendo más que el otro.
+
+Por otro lado la nota no es un 10 por varias cuestiones que puedo mejorar, entre ellas la que considero más importante es la de no hacer las cosas con tiempo, pues a veces se nos ha echado el tiempo encima por no tener en cuenta que puede haber problemas que nos lleven más tiempo del esperado. Aun con ello creo que he trabajado bien, ya no solo en lo personal si no a nivel de compañerismo.
+
+**2. QUÉ HE APRENDIDO.**
+
+Lo que considero más importante de todo es, sin lugar a dudas, el trabajo en equipo. Siempre he sido la típica persona que no le gustan los trabajos en equipo porque piensa que la otra persona lo hará mal, o que hace más que el resto por querer asegurarse de que todo esté bien. En este trabajo eso era inviable, por lo que he tenido que confiar en que mis compañeros harán bien las cosas y a tiempo, y a no tener que estar encima de ellos todo el rato.
+
+Considero que es lo más importante porque el día de mañana tendré que hacer esto mismo con gente que conozco incluso menos que a mis actuales compañeros de equipo, y hacer este ejercicio de confiar en tus compañeros es muy importante.
+
+También me quedo con aprender a decir las cosas que creo que están mal, otras veces me ha pasado de no decir algo por miedo a que la otra persona se enfade, o simplemente por vergüenza, pero en este trabajo he intentado decir en todo momento aquellas cosas que me parecían mal, y buscar una solución como equipo.
+
+Aunque es cierto que también he aprendido algo sobre Maven y la realización de pruebas en Java, considero que los dos puntos anteriores son los más importantes, pues esas habilidades sociales no se pueden entrenar por tu cuenta en casa, al contrario de Maven o pruebas con JUnit. Esto no quiere decir que no considere importante lo otro, pues Maven te ayuda a tener todo mucho más centralizado, y todo el entorno de pruebas y mantenimiento te ayudan a mantener un código más limpio y libre de errores.
+
 ***
 
 # Evaluación de la asignatura
